@@ -35,5 +35,8 @@ TIME_BUDGET_MIN = _int("FNM_TIME_BUDGET_MIN", 55)
 # Part du temps réservée à la construction du catalogue tant qu'il n'est pas complet.
 CATALOG_BUDGET_SHARE = float(os.environ.get("FNM_CATALOG_BUDGET_SHARE", 0.4))
 
+# Seuil de « map viable » : joueurs connectés en moyenne sur la journée (temps de jeu total / 1 440 min).
+VIABLE_AVG_CCU = _int("FNM_VIABLE_AVG_CCU", 200)
+
 # Pour les tests uniquement : force la date du jour (AAAA-MM-JJ).
 TODAY_OVERRIDE = os.environ.get("FNM_TODAY")

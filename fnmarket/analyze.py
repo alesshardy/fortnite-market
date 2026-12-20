@@ -121,6 +121,8 @@ def island_table(metrics: pd.DataFrame, catalog: pd.DataFrame):
     at_ref = m[m["date"] == ref].set_index("code")
     for c in ["plays", "peak_ccu", "avg_minutes", "favorites", "recommendations", "minutes_played"]:
         t[c] = at_ref[c]
+    # Joueurs connectés en moyenne sur la journée = minutes jouées / minutes dans une journée.
+    t["avg_ccu"] = t["minutes_played"] / 1440
     upto = m[m["date"] <= ref].sort_values("date")
     t["d1"] = upto.dropna(subset=["d1"]).groupby("code")["d1"].last()
     t["d7"] = upto.dropna(subset=["d7"]).groupby("code")["d7"].last()
@@ -153,6 +155,9 @@ def niche_stats(groups: dict[str, pd.DataFrame], ref: str, global_d1: float) -> 
         top1_share = top["players"].iloc[0] / total if total else 1.0
         med_d1 = g["d1"].median()
         med_min = g["avg_minutes"].median()
+        viable = g[g["avg_ccu"].fillna(0) >= config.VIABLE_AVG_CCU]
+        n_viable = len(viable)
+        viable_wo_leader = max(0, n_viable - 1)
         new_hits = int(((g["source"] == "new") & (g["first_seen"].fillna("") >= new_since) & (g["players"] >= 1000)).sum())
 
         demand = math.log10(1 + total)
@@ -165,6 +170,11 @@ def niche_stats(groups: dict[str, pd.DataFrame], ref: str, global_d1: float) -> 
             "top1_share": top1_share, "leader": top["title"].iloc[0], "median_d1": med_d1,
             "median_minutes": med_min, "new_hits": new_hits,
             "score": demand * growth_f * openness * ret_f / crowd,
+            "n_viable": n_viable,
+            "viable_wo_leader": viable_wo_leader,
+            "viable_share": n_viable / len(g),
+            "median_viable_ccu": viable["avg_ccu"].median() if n_viable else np.nan,
+            "viable_examples": list(viable.sort_values("avg_ccu")["title"].head(3)),
             "top3": list(top["title"].head(3)),
         })
     return pd.DataFrame(rows).sort_values("score", ascending=False) if rows else pd.DataFrame()
@@ -225,7 +235,8 @@ def build_report():
         g = creators[creators["code"].isin(codes)]
         g_act = g[g["players"].fillna(0) >= config.ACTIVE_MIN_PLAYERS]
         growth = g["last3"].sum() / g["prev4"].sum() - 1 if g["prev4"].sum() > 0 else np.nan
-        watch_rows.append([kw, str(len(g_act)), fmt_num(g["players"].sum()), fmt_pct(growth), sparkline(series)])
+        n_viable = int((g["avg_ccu"].fillna(0) >= config.VIABLE_AVG_CCU).sum())
+        watch_rows.append([kw, str(len(g_act)), str(n_viable), fmt_num(g["players"].sum()), fmt_pct(growth), sparkline(series)])
         watch_csv += [{"keyword": kw, "date": d, "players": v} for d, v in zip(window, series)]
 
     # ------------------------------------------------ texte
@@ -240,9 +251,9 @@ def build_report():
             ""]
 
     out += ["## Top 25 des îles (joueurs uniques sur la journée)", ""]
-    out.append(md_table([[i + 1, ("🅴 " if r.is_epic else "") + str(r.title), r.code, fmt_num(r.players), fmt_pct(r.growth),
+    out.append(md_table([[i + 1, ("🅴 " if r.is_epic else "") + str(r.title), r.code, fmt_num(r.players), fmt_num(r.avg_ccu), fmt_pct(r.growth),
                           fmt_num(r.avg_minutes) + " min", fmt_ret(r.d1)] for i, r in enumerate(top.itertuples())],
-                        ["#", "Île", "Code", "Joueurs", "Hausse", "Temps moyen", "Rétention J1"]))
+                        ["#", "Île", "Code", "Joueurs", "Connectés (moy.)", "Hausse", "Temps moyen", "Rétention J1"]))
     out += ["", "🅴 = mode officiel Epic", ""]
 
     out += ["## Îles en forte hausse (≥ 500 joueurs)", ""]
@@ -271,6 +282,33 @@ def build_report():
                              "Rétention J1 médiane", "Temps médian", "Nouvelles qui percent", "Score"]))
         out.append("")
 
+    def viable_md(df: pd.DataFrame, title: str, n=25):
+        nonlocal out
+        out += [f"## {title}", ""]
+        if df.empty or "n_viable" not in df:
+            out += ["_Pas assez de données._", ""]
+            return
+        d = df[df["n_viable"] >= 2].sort_values(["viable_wo_leader", "viable_share"], ascending=False)
+        if d.empty:
+            out += ["_Aucune niche avec au moins 2 maps viables pour l'instant._", ""]
+            return
+        out.append(md_table([[i + 1, r.niche, r.n_viable, r.n_active, fmt_pct(r.viable_share, False),
+                              fmt_num(r.median_viable_ccu), fmt_pct(r.top1_share, False), fmt_ret(r.median_d1),
+                              fmt_num(r.median_minutes) + " min", " / ".join(str(x)[:28] for x in r.viable_examples)]
+                             for i, r in enumerate(d.head(n).itertuples())],
+                            ["#", "Niche", f"Maps ≥ {config.VIABLE_AVG_CCU} connectés", "Îles actives", "Part viable",
+                             "Connectés médians (viables)", "Part du n°1", "Rétention J1 médiane", "Temps médian",
+                             "Plus petites maps viables"]))
+        out.append("")
+
+    out += ["## Où une map « moyenne » peut vivre", "",
+            f"Une map est dite **viable** si elle a eu en moyenne **≥ {config.VIABLE_AVG_CCU} joueurs connectés** sur la journée "
+            "(temps de jeu total ÷ 1 440 minutes). Les niches sont classées par **nombre de maps viables hors leader** : "
+            "plus il y en a, plus le public se répartit entre plusieurs maps au lieu d'aller tout entier au n°1. "
+            "La dernière colonne montre les maps viables les plus modestes : c'est le niveau à atteindre.", ""]
+    viable_md(kws, "Maps viables par mot-clé du titre")
+    viable_md(tags, "Maps viables par tag")
+
     out += ["## Comment lire le score d'opportunité", "",
             "Le score monte quand il y a **beaucoup de joueurs**, que la niche **progresse**, que le leader "
             "**ne capte pas tout** et que la **rétention** est meilleure que la moyenne. Il baisse quand la niche "
@@ -280,7 +318,7 @@ def build_report():
     niche_md(tags, "Niches par tag")
 
     out += ["## Mots-clés suivis (config/watchlist.txt)", ""]
-    out.append(md_table(watch_rows, ["Mot-clé", "Îles actives", "Joueurs", "Hausse", "14 derniers jours"]))
+    out.append(md_table(watch_rows, ["Mot-clé", "Îles actives", f"Maps ≥ {config.VIABLE_AVG_CCU} connectés", "Joueurs", "Hausse", "14 derniers jours"]))
     out += ["", "_Au début, les courbes montent aussi parce que la couverture s'élargit chaque jour._", ""]
     report = "\n".join(out)
 
@@ -291,7 +329,7 @@ def build_report():
     def records(df, cols):
         return json.loads(df[cols].to_json(orient="records", force_ascii=False)) if len(df) else []
 
-    island_cols = ["code", "title", "creator", "players", "growth", "avg_minutes", "d1", "d7", "tags", "first_seen"]
+    island_cols = ["code", "title", "creator", "players", "avg_ccu", "growth", "avg_minutes", "d1", "d7", "tags", "first_seen"]
     payload = {
         "date": ref,
         "coverage": {"catalog": len(catalog), "backfill_done": bool(state.get("backfill_done")),
