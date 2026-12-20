@@ -1,0 +1,18 @@
+# Mots-clés suivis jour après jour dans le rapport (recherchés dans les titres et les tags).
+# Une ligne par mot-clé, en minuscules. Ajoute librement les tiens.
+pillars
+brainrot
+tycoon
+steal
+2v2
+realistic
+box
+zone wars
+1v1
+horror
+escape
+roguelike
+deathrun
+prop hunt
+red vs blue
+evolution

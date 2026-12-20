@@ -1,0 +1,19 @@
+# Îles de référence, interrogées chaque jour quoi qu'il arrive (une par ligne, # pour commenter).
+# Elles servent de point de départ tant que le catalogue complet n'est pas construit.
+7786-0958-2481  # PILLARS
+4578-9693-3418  # PILLARS (DUO)
+4540-2792-0054  # SUPER PILLARS
+5133-2981-3097  # PILLARS TRIO
+2713-8007-6156  # PILLARS DUO 2V2
+9378-8458-1155  # Pillars Reload Duo 2v2
+6120-2440-8065  # INFINITE PILLARS SNIPER
+7875-7934-3852  # GO UP FOR BRAINROTS
+6980-2761-9936  # Fight The Brainrot
+8234-1352-6956  # MEGA RED VS BLUE
+2898-7886-8847  # CRAZY RVB RED VS BLUE
+6155-1398-4059  # 1V1 WITH EVERY GUN
+0148-0322-5437  # Piece Control 2v2
+4590-4493-7113  # The Pit - Free For All
+8765-4125-9209  # 1v1v1 Reload
+8532-9413-6963  # MINIGAME BOX PVP 100+ Minigames
+9481-9173-5194  # Relentless Battlegrounds
