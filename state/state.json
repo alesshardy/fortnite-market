@@ -1,0 +1,19 @@
+{
+  "backfill_cursor": null,
+  "backfill_done": true,
+  "sweep_offset": 20000,
+  "last_run": {
+    "date": "2026-12-20",
+    "catalog_size": 287006,
+    "new_islands": 0,
+    "islands_queried": 20016,
+    "metric_rows_saved": 2705,
+    "api": {
+      "requests": 27242,
+      "rate_limited": 6938,
+      "errors": 0,
+      "not_found": 0
+    },
+    "minutes": 87.9
+  }
+}

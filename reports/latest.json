@@ -1,0 +1,2382 @@
+{
+ "date": "2026-12-19",
+ "coverage": {
+  "catalog": 287006,
+  "backfill_done": true,
+  "islands_with_data": 2705,
+  "active_creator_islands": 634
+ },
+ "top": [
+  {
+   "code": "7786-0958-2481",
+   "title": "PILLARS",
+   "creator": "hive",
+   "players": 1128905,
+   "growth": null,
+   "avg_minutes": 37.14,
+   "d1": 0.38,
+   "d7": 0.22,
+   "tags": "just for fun|minigame|party game|pvp",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0148-0322-5437",
+   "title": "Piece Control 2v2 🎯",
+   "creator": "bullseye",
+   "players": 943047,
+   "growth": null,
+   "avg_minutes": 23.55,
+   "d1": 0.38,
+   "d7": 0.23,
+   "tags": "boxfight|practice|duo|2v2",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "6155-1398-4059",
+   "title": "1V1 WITH EVERY GUN",
+   "creator": "hive",
+   "players": 725428,
+   "growth": null,
+   "avg_minutes": 37.41,
+   "d1": 0.38,
+   "d7": 0.2,
+   "tags": "pvp|just for fun|1v1",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "8234-1352-6956",
+   "title": "MEGA RED VS BLUE",
+   "creator": "rvb",
+   "players": 724919,
+   "growth": null,
+   "avg_minutes": 36.78,
+   "d1": 0.4,
+   "d7": 0.22,
+   "tags": "just for fun|pvp|team deathmatch|shooter",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "4590-4493-7113",
+   "title": "The Pit - Free For All",
+   "creator": "thepitland",
+   "players": 312380,
+   "growth": null,
+   "avg_minutes": 31.27,
+   "d1": 0.33,
+   "d7": 0.16,
+   "tags": "free for all|practice|pvp|respawn",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "8765-4125-9209",
+   "title": "1v1v1 Reload",
+   "creator": "chhetz",
+   "players": 294707,
+   "growth": null,
+   "avg_minutes": 27.19,
+   "d1": 0.37,
+   "d7": 0.18,
+   "tags": "free for all|practice|pvp|1v1",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "7875-7934-3852",
+   "title": "GO UP FOR BRAINROTS",
+   "creator": "ferins",
+   "players": 283518,
+   "growth": null,
+   "avg_minutes": 115.6,
+   "d1": 0.69,
+   "d7": 0.52,
+   "tags": "tycoon|casual|simulator|just for fun",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "2898-7886-8847",
+   "title": "CRAZY RVB RED VS BLUE [SHOOTER]",
+   "creator": "rvb",
+   "players": 239273,
+   "growth": null,
+   "avg_minutes": 30.51,
+   "d1": 0.35,
+   "d7": 0.15,
+   "tags": "pvp|team deathmatch|just for fun|practice",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "8532-9413-6963",
+   "title": "MINIGAME BOX PVP 📦 100+ Minigames 👑",
+   "creator": "minigame",
+   "players": 162388,
+   "growth": null,
+   "avg_minutes": 28.99,
+   "d1": 0.19,
+   "d7": 0.09,
+   "tags": "boxfight|practice|pvp|minigame",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "4578-9693-3418",
+   "title": "PILLARS (DUO)",
+   "creator": "hive",
+   "players": 151006,
+   "growth": null,
+   "avg_minutes": 29.51,
+   "d1": 0.25,
+   "d7": 0.08,
+   "tags": "just for fun|minigame|party game|pvp",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0436-4014-2060",
+   "title": "🏆 سكرمز SHHM 🏆",
+   "creator": "shhm",
+   "players": 118544,
+   "growth": null,
+   "avg_minutes": 23.9,
+   "d1": 0.26,
+   "d7": 0.09,
+   "tags": "zonewars|battle royale|competitive|arena",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "2713-8007-6156",
+   "title": "PILLARS DUO 2V2",
+   "creator": "frozenarctic",
+   "players": 110449,
+   "growth": null,
+   "avg_minutes": 36.4,
+   "d1": 0.36,
+   "d7": 0.21,
+   "tags": "just for fun|minigame|party game|2v2",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0246-9387-6981",
+   "title": "TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو",
+   "creator": "d7b",
+   "players": 106694,
+   "growth": null,
+   "avg_minutes": 36.08,
+   "d1": 0.36,
+   "d7": 0.08,
+   "tags": "zonewars|trios|practice|competitive",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "4540-2792-0054",
+   "title": "SUPER PILLARS",
+   "creator": "noble6",
+   "players": 88503,
+   "growth": null,
+   "avg_minutes": 39.55,
+   "d1": 0.39,
+   "d7": 0.23,
+   "tags": "pvp|just for fun|party game|minigame",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0466-4463-4358",
+   "title": "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+   "creator": "sollyyy",
+   "players": 73561,
+   "growth": null,
+   "avg_minutes": 21.86,
+   "d1": 0.14,
+   "d7": 0.03,
+   "tags": "parkour|deathrun|minigame|platformer",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "6980-2761-9936",
+   "title": "Fight The Brainrot",
+   "creator": "neverty7",
+   "players": 64898,
+   "growth": null,
+   "avg_minutes": 75.03,
+   "d1": 0.58,
+   "d7": 0.36,
+   "tags": "simulator|just for fun|casual|tycoon",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "5133-2981-3097",
+   "title": "PILLARS TRIO",
+   "creator": "noble6",
+   "players": 64735,
+   "growth": null,
+   "avg_minutes": 38.63,
+   "d1": 0.3,
+   "d7": 0.08,
+   "tags": "minigame|just for fun|3v3|party game",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0334-0552-2521",
+   "title": "1V1V1 SKINS FFA",
+   "creator": "dxnettefn",
+   "players": 61953,
+   "growth": null,
+   "avg_minutes": 22.83,
+   "d1": 0.17,
+   "d7": 0.02,
+   "tags": "just for fun|pvp|free for all|practice",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0238-7347-7680",
+   "title": "Crosshair Training (Aim & Edit)🎯",
+   "creator": "exceed",
+   "players": 56918,
+   "growth": null,
+   "avg_minutes": 18.61,
+   "d1": 0.22,
+   "d7": 0.06,
+   "tags": "edit course|aim course|practice|competitive",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0337-2763-6635",
+   "title": "Fish for secret Pets",
+   "creator": "aymoritz",
+   "players": 56557,
+   "growth": null,
+   "avg_minutes": 39.82,
+   "d1": 0.14,
+   "d7": null,
+   "tags": "tycoon|minigame|simulator|casual",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0017-2877-1308",
+   "title": "GROW THE BRAINROT",
+   "creator": "takuman_kamikz",
+   "players": 53966,
+   "growth": null,
+   "avg_minutes": 208.63,
+   "d1": 0.86,
+   "d7": 0.71,
+   "tags": "tycoon|simulator|casual|just for fun",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0012-0771-3645",
+   "title": "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+   "creator": "arpix",
+   "players": 46516,
+   "growth": null,
+   "avg_minutes": 17.04,
+   "d1": 0.13,
+   "d7": 0.04,
+   "tags": "gun game|one shot|just for fun|free for all",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "6120-2440-8065",
+   "title": "INFINITE PILLARS SNIPER",
+   "creator": "pillarsan",
+   "players": 40257,
+   "growth": null,
+   "avg_minutes": 35.25,
+   "d1": 0.32,
+   "d7": 0.13,
+   "tags": "minigame|just for fun|party game|pvp",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "0153-8328-7526",
+   "title": "PANDVIL Box Fights (1v1) 📦",
+   "creator": "pandvil",
+   "players": 39199,
+   "growth": null,
+   "avg_minutes": 17.86,
+   "d1": 0.25,
+   "d7": 0.12,
+   "tags": "1v1|boxfight|practice|solo",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  },
+  {
+   "code": "9481-9173-5194",
+   "title": "Relentless Battlegrounds",
+   "creator": "glowvector",
+   "players": 36977,
+   "growth": null,
+   "avg_minutes": 31.13,
+   "d1": 0.27,
+   "d7": 0.07,
+   "tags": "action|heroes|free for all|just for fun",
+   "first_seen": "2026-12-20",
+   "is_epic": false
+  }
+ ],
+ "rising": [],
+ "breakout": [],
+ "niches_keyword": [
+  {
+   "niche": "sniper",
+   "n_active": 5,
+   "players": 90314,
+   "growth": null,
+   "top1_share": 0.5150475009,
+   "leader": "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+   "median_d1": 0.25,
+   "median_minutes": 25.15,
+   "new_hits": 0,
+   "score": 5.3891118407,
+   "top3": [
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE PILLARS SNIPER",
+    "🎯SNIPER ONE SHOT💥GUN GAME⭐"
+   ]
+  },
+  {
+   "niche": "brainrot",
+   "n_active": 5,
+   "players": 119316,
+   "growth": null,
+   "top1_share": 0.5439169935,
+   "leader": "Fight The Brainrot",
+   "median_d1": 0.42,
+   "median_minutes": 75.03,
+   "new_hits": 0,
+   "score": 5.3461651637,
+   "top3": [
+    "Fight The Brainrot",
+    "GROW THE BRAINROT",
+    "PULL A LUCKY BLOCK [BRAINROT SURVIVAL]"
+   ]
+  },
+  {
+   "niche": "trio",
+   "n_active": 3,
+   "players": 171496,
+   "growth": null,
+   "top1_share": 0.6221369595,
+   "leader": "TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو",
+   "median_d1": 0.3,
+   "median_minutes": 36.08,
+   "new_hits": 0,
+   "score": 5.3050443051,
+   "top3": [
+    "TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو",
+    "PILLARS TRIO",
+    "Trio Escape Room part 3"
+   ]
+  },
+  {
+   "niche": "build",
+   "n_active": 27,
+   "players": 71963,
+   "growth": null,
+   "top1_share": 0.3464002335,
+   "leader": "Free build 1v1 [FFA]",
+   "median_d1": 0.31,
+   "median_minutes": 22.48,
+   "new_hits": 0,
+   "score": 4.6924590478,
+   "top3": [
+    "Free build 1v1 [FFA]",
+    "AXLO 1V1 BUILD FIGHT [200 PUMP]",
+    "Falco 1v1 Build Fights (200 Pumps)"
+   ]
+  },
+  {
+   "niche": "roguelike",
+   "n_active": 12,
+   "players": 31377,
+   "growth": null,
+   "top1_share": 0.3830831501,
+   "leader": "THE BANK HEIST [ROGUELIKE]",
+   "median_d1": 0.21,
+   "median_minutes": 34.655,
+   "new_hits": 0,
+   "score": 4.289954355,
+   "top3": [
+    "THE BANK HEIST [ROGUELIKE]",
+    "GILLA ROGUELIKE",
+    "ESCAPE FROM PRISON [ROGUELIKE]"
+   ]
+  },
+  {
+   "niche": "players",
+   "n_active": 4,
+   "players": 26085,
+   "growth": null,
+   "top1_share": 0.6373778033,
+   "leader": "高性能 1v1 (16 Players)",
+   "median_d1": 0.245,
+   "median_minutes": 31.57,
+   "new_hits": 0,
+   "score": 4.2682201998,
+   "top3": [
+    "高性能 1v1 (16 Players)",
+    "⭐FASHION SHOW 50 PLAYERS🎭",
+    "🍌PEELY FFA | 30 PLAYERS"
+   ]
+  },
+  {
+   "niche": "pumps",
+   "n_active": 11,
+   "players": 60151,
+   "growth": null,
+   "top1_share": 0.6081528154,
+   "leader": "Wayz 1v1 Map (200 Pumps)",
+   "median_d1": 0.35,
+   "median_minutes": 24.61,
+   "new_hits": 0,
+   "score": 4.1516411264,
+   "top3": [
+    "Wayz 1v1 Map (200 Pumps)",
+    "Falco 1v1 Build Fights (200 Pumps)",
+    "MALO 1V1 BUILD FIGHTS (200 PUMPS)"
+   ]
+  },
+  {
+   "niche": "duo",
+   "n_active": 9,
+   "players": 295862,
+   "growth": null,
+   "top1_share": 0.5103933591,
+   "leader": "PILLARS (DUO)",
+   "median_d1": 0.18,
+   "median_minutes": 22.98,
+   "new_hits": 0,
+   "score": 4.1248034227,
+   "top3": [
+    "PILLARS (DUO)",
+    "PILLARS DUO 2V2",
+    "Pillars Reload Duo 2v2"
+   ]
+  },
+  {
+   "niche": "party",
+   "n_active": 6,
+   "players": 1087,
+   "growth": null,
+   "top1_share": 0.2870285189,
+   "leader": "PARTY ROYALE RVEN 2.1",
+   "median_d1": 0.445,
+   "median_minutes": 85.855,
+   "new_hits": 0,
+   "score": 4.0303450892,
+   "top3": [
+    "PARTY ROYALE RVEN 2.1",
+    "Mero's Party Piano",
+    "LOOK PARTY ROYAL 2.0"
+   ]
+  },
+  {
+   "niche": "infinite",
+   "n_active": 11,
+   "players": 108350,
+   "growth": null,
+   "top1_share": 0.4293124135,
+   "leader": "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+   "median_d1": 0.18,
+   "median_minutes": 24.26,
+   "new_hits": 0,
+   "score": 3.9952958781,
+   "top3": [
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE PILLARS SNIPER",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯"
+   ]
+  },
+  {
+   "niche": "fights",
+   "n_active": 14,
+   "players": 62610,
+   "growth": null,
+   "top1_share": 0.6260820955,
+   "leader": "PANDVIL Box Fights (1v1) 📦",
+   "median_d1": 0.33,
+   "median_minutes": 23.05,
+   "new_hits": 0,
+   "score": 3.9044496955,
+   "top3": [
+    "PANDVIL Box Fights (1v1) 📦",
+    "Falco 1v1 Build Fights (200 Pumps)",
+    "MALO 1V1 BUILD FIGHTS (200 PUMPS)"
+   ]
+  },
+  {
+   "niche": "bots",
+   "n_active": 5,
+   "players": 3671,
+   "growth": null,
+   "top1_share": 0.4780713702,
+   "leader": "ULTRA 99 BOTS ROYALE 🏆",
+   "median_d1": 0.23,
+   "median_minutes": 24.25,
+   "new_hits": 0,
+   "score": 3.8654800221,
+   "top3": [
+    "ULTRA 99 BOTS ROYALE 🏆",
+    "FREEBUILD EDIT TRAINING 📝 BOTS MAP",
+    "🧟99 BOTS ZOMBIES🧟PRISON SCARY HORROR"
+   ]
+  },
+  {
+   "niche": "2v2",
+   "n_active": 7,
+   "players": 1086937,
+   "growth": null,
+   "top1_share": 0.8676188224,
+   "leader": "Piece Control 2v2 🎯",
+   "median_d1": 0.26,
+   "median_minutes": 23.55,
+   "new_hits": 0,
+   "score": 3.8526058539,
+   "top3": [
+    "Piece Control 2v2 🎯",
+    "PILLARS DUO 2V2",
+    "Pillars Reload Duo 2v2"
+   ]
+  },
+  {
+   "niche": "last",
+   "n_active": 6,
+   "players": 48102,
+   "growth": null,
+   "top1_share": 0.5081285601,
+   "leader": "CLEAN THE DESERT : EVERY LAST GRAIN",
+   "median_d1": 0.18,
+   "median_minutes": 19.99,
+   "new_hits": 0,
+   "score": 3.7580603592,
+   "top3": [
+    "CLEAN THE DESERT : EVERY LAST GRAIN",
+    "HARD PARKOUR 811 ⚡ LAST JUMP",
+    "2v3 clutch 🌀 the Last STORM - سكرمز"
+   ]
+  },
+  {
+   "niche": "ffa",
+   "n_active": 21,
+   "players": 145453,
+   "growth": null,
+   "top1_share": 0.4259314005,
+   "leader": "1V1V1 SKINS FFA",
+   "median_d1": 0.18,
+   "median_minutes": 21.22,
+   "new_hits": 0,
+   "score": 3.6444366262,
+   "top3": [
+    "1V1V1 SKINS FFA",
+    "Free build 1v1 [FFA]",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯"
+   ]
+  },
+  {
+   "niche": "royale",
+   "n_active": 8,
+   "players": 8717,
+   "growth": null,
+   "top1_share": 0.6408167948,
+   "leader": "BRIX BATTLE ROYALE DUOS 2",
+   "median_d1": 0.35,
+   "median_minutes": 55.11,
+   "new_hits": 0,
+   "score": 3.4619688429,
+   "top3": [
+    "BRIX BATTLE ROYALE DUOS 2",
+    "ULTRA 99 BOTS ROYALE 🏆",
+    "FORTNITE OG PLAYGROUND (BATTLE ROYALE)"
+   ]
+  },
+  {
+   "niche": "shot",
+   "n_active": 15,
+   "players": 142565,
+   "growth": null,
+   "top1_share": 0.5159821836,
+   "leader": "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+   "median_d1": 0.17,
+   "median_minutes": 23.78,
+   "new_hits": 0,
+   "score": 3.3365549877,
+   "top3": [
+    "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯"
+   ]
+  },
+  {
+   "niche": "hub",
+   "n_active": 3,
+   "players": 1508,
+   "growth": null,
+   "top1_share": 0.5218832891,
+   "leader": "PRACTICE HUB [NYRO]",
+   "median_d1": 0.22,
+   "median_minutes": 19.38,
+   "new_hits": 0,
+   "score": 3.320338607,
+   "top3": [
+    "PRACTICE HUB [NYRO]",
+    "TRAIN HUB 🎯",
+    "YoJaz Edit Aim Piece Practice Hub"
+   ]
+  },
+  {
+   "niche": "guns",
+   "n_active": 7,
+   "players": 37612,
+   "growth": null,
+   "top1_share": 0.4151600553,
+   "leader": "OP 1V1 - ALL GUNS (WOC)",
+   "median_d1": 0.15,
+   "median_minutes": 25.7,
+   "new_hits": 0,
+   "score": 3.2972616957,
+   "top3": [
+    "OP 1V1 - ALL GUNS (WOC)",
+    "ALL GUNS 1V1 - FFA & DRIVE LAGRI",
+    "STAR WARS 1V1 ALL GUNS & CARS"
+   ]
+  },
+  {
+   "niche": "chill",
+   "n_active": 4,
+   "players": 1715,
+   "growth": null,
+   "top1_share": 0.616909621,
+   "leader": "BEST SLIDE AND CHILL 🚀😴 [NEW]",
+   "median_d1": 0.255,
+   "median_minutes": 54.01,
+   "new_hits": 0,
+   "score": 3.206856205,
+   "top3": [
+    "BEST SLIDE AND CHILL 🚀😴 [NEW]",
+    "CHILL INFINITE FLOW  🏆",
+    "BEST SLIDE AND CHILL RELAX🌟"
+   ]
+  },
+  {
+   "niche": "reload",
+   "n_active": 11,
+   "players": 437249,
+   "growth": null,
+   "top1_share": 0.674002685,
+   "leader": "1v1v1 Reload",
+   "median_d1": 0.17,
+   "median_minutes": 17.84,
+   "new_hits": 0,
+   "score": 3.1922458768,
+   "top3": [
+    "1v1v1 Reload",
+    "TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو",
+    "Pillars Reload Duo 2v2"
+   ]
+  },
+  {
+   "niche": "freebuild",
+   "n_active": 5,
+   "players": 2207,
+   "growth": null,
+   "top1_share": 0.6352514726,
+   "leader": "FREEBUILD EDIT TRAINING 📝 BOTS MAP",
+   "median_d1": 0.28,
+   "median_minutes": 17.51,
+   "new_hits": 0,
+   "score": 3.1579230297,
+   "top3": [
+    "FREEBUILD EDIT TRAINING 📝 BOTS MAP",
+    "Arenix Freebuild",
+    "Crank Simulator - FREEBUILD"
+   ]
+  },
+  {
+   "niche": "zombie",
+   "n_active": 5,
+   "players": 3997,
+   "growth": null,
+   "top1_share": 0.5011258444,
+   "leader": "🧟ZOMBIE TOWER TRAP DEFENSE MILITARY🪖",
+   "median_d1": 0.19,
+   "median_minutes": 23.69,
+   "new_hits": 0,
+   "score": 3.1480568287,
+   "top3": [
+    "🧟ZOMBIE TOWER TRAP DEFENSE MILITARY🪖",
+    "ESCAPE ZOMBIE APOCALYPSE [ROGUELIKE]",
+    "Xmen Zombie Attack"
+   ]
+  },
+  {
+   "niche": "piece",
+   "n_active": 7,
+   "players": 954874,
+   "growth": null,
+   "top1_share": 0.9876140726,
+   "leader": "Piece Control 2v2 🎯",
+   "median_d1": 0.27,
+   "median_minutes": 22.28,
+   "new_hits": 0,
+   "score": 3.0002561717,
+   "top3": [
+    "Piece Control 2v2 🎯",
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "ASCEND TRAINING 🎯 (AIM EDIT PIECE)"
+   ]
+  },
+  {
+   "niche": "tilted",
+   "n_active": 3,
+   "players": 318,
+   "growth": null,
+   "top1_share": 0.4842767296,
+   "leader": "ZONE TILTED TOWERS ANGOLANO [Costa]",
+   "median_d1": 0.305,
+   "median_minutes": 32.48,
+   "new_hits": 0,
+   "score": 2.9714641865,
+   "top3": [
+    "ZONE TILTED TOWERS ANGOLANO [Costa]",
+    "Frozen Tilted Zone Wars",
+    "🏆 Tilted ZoneWars (Runz)"
+   ]
+  },
+  {
+   "niche": "1v1v1",
+   "n_active": 10,
+   "players": 367250,
+   "growth": null,
+   "top1_share": 0.8024697073,
+   "leader": "1v1v1 Reload",
+   "median_d1": 0.19,
+   "median_minutes": 23.995,
+   "new_hits": 0,
+   "score": 2.9681801977,
+   "top3": [
+    "1v1v1 Reload",
+    "1V1V1 SKINS FFA",
+    "1V1V1 ZONE WARS - ZERO BUILD"
+   ]
+  },
+  {
+   "niche": "one",
+   "n_active": 14,
+   "players": 69768,
+   "growth": null,
+   "top1_share": 0.6667239995,
+   "leader": "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+   "median_d1": 0.19,
+   "median_minutes": 24.395,
+   "new_hits": 0,
+   "score": 2.9632392336,
+   "top3": [
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯",
+    "🎯SNIPER ONE SHOT💥GUN GAME⭐"
+   ]
+  },
+  {
+   "niche": "star",
+   "n_active": 6,
+   "players": 17061,
+   "growth": null,
+   "top1_share": 0.601899068,
+   "leader": "STAR WARS 1V1 ALL GUNS & CARS",
+   "median_d1": 0.17,
+   "median_minutes": 19.89,
+   "new_hits": 0,
+   "score": 2.8812311426,
+   "top3": [
+    "STAR WARS 1V1 ALL GUNS & CARS",
+    "STAR WARS GUN GAME",
+    "STAR WARS TRICK SHOT 100+ 🎯"
+   ]
+  },
+  {
+   "niche": "fight",
+   "n_active": 15,
+   "players": 84855,
+   "growth": null,
+   "top1_share": 0.7648105592,
+   "leader": "Fight The Brainrot",
+   "median_d1": 0.21,
+   "median_minutes": 20.4,
+   "new_hits": 0,
+   "score": 2.8667514932,
+   "top3": [
+    "Fight The Brainrot",
+    "AXLO 1V1 BUILD FIGHT [200 PUMP]",
+    "Godzilla vs Kong Boss Fight Event"
+   ]
+  },
+  {
+   "niche": "1v1",
+   "n_active": 78,
+   "players": 963480,
+   "growth": null,
+   "top1_share": 0.7529248142,
+   "leader": "1V1 WITH EVERY GUN",
+   "median_d1": 0.235,
+   "median_minutes": 20.25,
+   "new_hits": 0,
+   "score": 2.8502331392,
+   "top3": [
+    "1V1 WITH EVERY GUN",
+    "PANDVIL Box Fights (1v1) 📦",
+    "Wayz 1v1 Map (200 Pumps)"
+   ]
+  },
+  {
+   "niche": "eggs",
+   "n_active": 3,
+   "players": 1399,
+   "growth": null,
+   "top1_share": 0.611150822,
+   "leader": "FRONT FLIP FOR EGGS 🥚",
+   "median_d1": 0.21,
+   "median_minutes": 30.58,
+   "new_hits": 0,
+   "score": 2.8281012722,
+   "top3": [
+    "FRONT FLIP FOR EGGS 🥚",
+    "RUN FOR EGGS 🥚 [ADVENTURE]",
+    "STEAL ALL EGGS"
+   ]
+  },
+  {
+   "niche": "show",
+   "n_active": 3,
+   "players": 10896,
+   "growth": null,
+   "top1_share": 0.8328744493,
+   "leader": "⭐FASHION SHOW 50 PLAYERS🎭",
+   "median_d1": 0.22,
+   "median_minutes": 19.36,
+   "new_hits": 0,
+   "score": 2.7707257187,
+   "top3": [
+    "⭐FASHION SHOW 50 PLAYERS🎭",
+    "AURA SHOW 🏆 - CONCOURS D'AURA XSAM",
+    "Fashion Show - 60 Players 🎭 Orrylive"
+   ]
+  },
+  {
+   "niche": "brainrots",
+   "n_active": 7,
+   "players": 285935,
+   "growth": null,
+   "top1_share": 0.9915470299,
+   "leader": "GO UP FOR BRAINROTS",
+   "median_d1": 0.265,
+   "median_minutes": 35.07,
+   "new_hits": 0,
+   "score": 2.7131005543,
+   "top3": [
+    "GO UP FOR BRAINROTS",
+    "SNIPE FOR BRAINROTS",
+    "GARDEN VS BRAINROTS"
+   ]
+  },
+  {
+   "niche": "free",
+   "n_active": 13,
+   "players": 356656,
+   "growth": null,
+   "top1_share": 0.8758579696,
+   "leader": "The Pit - Free For All",
+   "median_d1": 0.2,
+   "median_minutes": 22.63,
+   "new_hits": 0,
+   "score": 2.6292118808,
+   "top3": [
+    "The Pit - Free For All",
+    "Free build 1v1 [FFA]",
+    "1V1 FREE BUILD FFA"
+   ]
+  },
+  {
+   "niche": "aim",
+   "n_active": 10,
+   "players": 68953,
+   "growth": null,
+   "top1_share": 0.8254608211,
+   "leader": "Crosshair Training (Aim & Edit)🎯",
+   "median_d1": 0.2,
+   "median_minutes": 18.67,
+   "new_hits": 0,
+   "score": 2.6168120428,
+   "top3": [
+    "Crosshair Training (Aim & Edit)🎯",
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "ASCEND TRAINING 🎯 (AIM EDIT PIECE)"
+   ]
+  },
+  {
+   "niche": "practice",
+   "n_active": 8,
+   "players": 11382,
+   "growth": null,
+   "top1_share": 0.8509927956,
+   "leader": "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+   "median_d1": 0.245,
+   "median_minutes": 19.355,
+   "new_hits": 0,
+   "score": 2.6129227678,
+   "top3": [
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "PRACTICE HUB [NYRO]",
+    "Ultimate Practice Map! (🎯📝🧩)"
+   ]
+  },
+  {
+   "niche": "edit",
+   "n_active": 16,
+   "players": 70818,
+   "growth": null,
+   "top1_share": 0.8037222175,
+   "leader": "Crosshair Training (Aim & Edit)🎯",
+   "median_d1": 0.205,
+   "median_minutes": 17.44,
+   "new_hits": 0,
+   "score": 2.5612547246,
+   "top3": [
+    "Crosshair Training (Aim & Edit)🎯",
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "ASCEND TRAINING 🎯 (AIM EDIT PIECE)"
+   ]
+  },
+  {
+   "niche": "world",
+   "n_active": 5,
+   "players": 2886,
+   "growth": null,
+   "top1_share": 0.5997920998,
+   "leader": "MEGA FUN DRIVE OPEN WORLD",
+   "median_d1": 0.18,
+   "median_minutes": 39.12,
+   "new_hits": 0,
+   "score": 2.560468057,
+   "top3": [
+    "MEGA FUN DRIVE OPEN WORLD",
+    "World Of Trucks",
+    "Jurassic World"
+   ]
+  },
+  {
+   "niche": "training",
+   "n_active": 10,
+   "players": 60759,
+   "growth": null,
+   "top1_share": 0.936783028,
+   "leader": "Crosshair Training (Aim & Edit)🎯",
+   "median_d1": 0.275,
+   "median_minutes": 18.06,
+   "new_hits": 0,
+   "score": 2.5314856939,
+   "top3": [
+    "Crosshair Training (Aim & Edit)🎯",
+    "ASCEND TRAINING 🎯 (AIM EDIT PIECE)",
+    "FREEBUILD EDIT TRAINING 📝 BOTS MAP"
+   ]
+  },
+  {
+   "niche": "zone",
+   "n_active": 18,
+   "players": 8854,
+   "growth": null,
+   "top1_share": 0.4082900384,
+   "leader": "1V1V1 ZONE WARS - ZERO BUILD",
+   "median_d1": 0.155,
+   "median_minutes": 19.47,
+   "new_hits": 0,
+   "score": 2.5161722726,
+   "top3": [
+    "1V1V1 ZONE WARS - ZERO BUILD",
+    "INFINITE DUO ZONE WARS العاصفه الانهائية",
+    "💙BIOS DUO - ZONE WARS🌀"
+   ]
+  },
+  {
+   "niche": "storm",
+   "n_active": 3,
+   "players": 9541,
+   "growth": null,
+   "top1_share": 0.9115396709,
+   "leader": "2v3 clutch 🌀 the Last STORM - سكرمز",
+   "median_d1": 0.23,
+   "median_minutes": 22.58,
+   "new_hits": 0,
+   "score": 2.4782348889,
+   "top3": [
+    "2v3 clutch 🌀 the Last STORM - سكرمز",
+    "2v2 clutch 🌀 the Last STORM - سكرمز",
+    "2V2 2VS2 THE LAST STORM 🌀 - 3DH"
+   ]
+  },
+  {
+   "niche": "factory",
+   "n_active": 3,
+   "players": 1941,
+   "growth": null,
+   "top1_share": 0.6450283359,
+   "leader": "Toy Factory Tycoon",
+   "median_d1": 0.18,
+   "median_minutes": 22.18,
+   "new_hits": 0,
+   "score": 2.4285877827,
+   "top3": [
+    "Toy Factory Tycoon",
+    "MY PIZZA FACTORY",
+    "Abandoned Toy Factory Horror Map C2"
+   ]
+  },
+  {
+   "niche": "levels",
+   "n_active": 4,
+   "players": 1661,
+   "growth": null,
+   "top1_share": 0.700782661,
+   "leader": "HARD PARKOUR 20 LEVELS ⭐ 9091 باركور صعب",
+   "median_d1": 0.2,
+   "median_minutes": 14.26,
+   "new_hits": 0,
+   "score": 2.3859425025,
+   "top3": [
+    "HARD PARKOUR 20 LEVELS ⭐ 9091 باركور صعب",
+    "HARD PARKOUR 20 LEVELS باركور صعب",
+    "Riy HARD 15 LEVELS (0047)"
+   ]
+  },
+  {
+   "niche": "solo",
+   "n_active": 8,
+   "players": 1572,
+   "growth": null,
+   "top1_share": 0.4058524173,
+   "leader": "🔄Reload Solo SCRIMS🔄",
+   "median_d1": 0.15,
+   "median_minutes": 19.555,
+   "new_hits": 0,
+   "score": 2.2789361052,
+   "top3": [
+    "🔄Reload Solo SCRIMS🔄",
+    "🥇🏆SOLO BOX SCRIMS",
+    "Desert Solo Fight"
+   ]
+  },
+  {
+   "niche": "desert",
+   "n_active": 7,
+   "players": 26728,
+   "growth": null,
+   "top1_share": 0.9144717151,
+   "leader": "CLEAN THE DESERT : EVERY LAST GRAIN",
+   "median_d1": 0.21,
+   "median_minutes": 24.8,
+   "new_hits": 0,
+   "score": 2.2658318987,
+   "top3": [
+    "CLEAN THE DESERT : EVERY LAST GRAIN",
+    "DESERT DRIVE FREE FOR ALL🌵🏜️",
+    "Desert Solo Fight"
+   ]
+  },
+  {
+   "niche": "ragdoll",
+   "n_active": 5,
+   "players": 860,
+   "growth": null,
+   "top1_share": 0.3197674419,
+   "leader": "RAGDOLL CITY",
+   "median_d1": 0.14,
+   "median_minutes": 13.91,
+   "new_hits": 0,
+   "score": 2.2597851902,
+   "top3": [
+    "RAGDOLL CITY",
+    "FORTNITE RAGDOLL ENGINE",
+    "💥RAGDOLL PLAYGROUND"
+   ]
+  },
+  {
+   "niche": "gun",
+   "n_active": 13,
+   "players": 800853,
+   "growth": null,
+   "top1_share": 0.9058191703,
+   "leader": "1V1 WITH EVERY GUN",
+   "median_d1": 0.17,
+   "median_minutes": 23.78,
+   "new_hits": 0,
+   "score": 2.2474229421,
+   "top3": [
+    "1V1 WITH EVERY GUN",
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯"
+   ]
+  },
+  {
+   "niche": "1v1s",
+   "n_active": 3,
+   "players": 230,
+   "growth": null,
+   "top1_share": 0.3695652174,
+   "leader": "SLO MO 1v1s EXR1Y",
+   "median_d1": 0.17,
+   "median_minutes": 19.84,
+   "new_hits": 0,
+   "score": 2.2283186702,
+   "top3": [
+    "SLO MO 1v1s EXR1Y",
+    "SIZL 1v1s🔥",
+    "Slow Motion 1v1s - ADVANCED"
+   ]
+  },
+  {
+   "niche": "wars",
+   "n_active": 27,
+   "players": 26030,
+   "growth": null,
+   "top1_share": 0.3945063388,
+   "leader": "STAR WARS 1V1 ALL GUNS & CARS",
+   "median_d1": 0.13,
+   "median_minutes": 18.1,
+   "new_hits": 0,
+   "score": 2.2079289054,
+   "top3": [
+    "STAR WARS 1V1 ALL GUNS & CARS",
+    "STAR WARS GUN GAME",
+    "1V1V1 ZONE WARS - ZERO BUILD"
+   ]
+  },
+  {
+   "niche": "box",
+   "n_active": 8,
+   "players": 202661,
+   "growth": null,
+   "top1_share": 0.8012789831,
+   "leader": "MINIGAME BOX PVP 📦 100+ Minigames 👑",
+   "median_d1": 0.14,
+   "median_minutes": 19.09,
+   "new_hits": 0,
+   "score": 2.1657450286,
+   "top3": [
+    "MINIGAME BOX PVP 📦 100+ Minigames 👑",
+    "PANDVIL Box Fights (1v1) 📦",
+    "BOX FIGHT ZONE WARS - BOXFIGHT ZONE WARS"
+   ]
+  },
+  {
+   "niche": "zero",
+   "n_active": 3,
+   "players": 3811,
+   "growth": null,
+   "top1_share": 0.9485699292,
+   "leader": "1V1V1 ZONE WARS - ZERO BUILD",
+   "median_d1": 0.25,
+   "median_minutes": 25.16,
+   "new_hits": 0,
+   "score": 2.1603811863,
+   "top3": [
+    "1V1V1 ZONE WARS - ZERO BUILD",
+    "Zero Build Pit",
+    "2v2 ZB PAQUAT ZERO BUILD"
+   ]
+  },
+  {
+   "niche": "run",
+   "n_active": 5,
+   "players": 7956,
+   "growth": null,
+   "top1_share": 0.8804675716,
+   "leader": "RUN AND SCREAM [HORROR]",
+   "median_d1": 0.2,
+   "median_minutes": 23.41,
+   "new_hits": 0,
+   "score": 2.1208828058,
+   "top3": [
+    "RUN AND SCREAM [HORROR]",
+    "RUN FOR EGGS 🥚 [ADVENTURE]",
+    "🌈 Rainbow Ghost Run 👻"
+   ]
+  },
+  {
+   "niche": "every",
+   "n_active": 7,
+   "players": 756575,
+   "growth": null,
+   "top1_share": 0.9588315765,
+   "leader": "1V1 WITH EVERY GUN",
+   "median_d1": 0.16,
+   "median_minutes": 28.3,
+   "new_hits": 0,
+   "score": 2.0947064104,
+   "top3": [
+    "1V1 WITH EVERY GUN",
+    "CLEAN THE DESERT : EVERY LAST GRAIN",
+    "🤫 CHRISTMAS SECRET PVP – EVERY GUN 🎯"
+   ]
+  },
+  {
+   "niche": "crazy",
+   "n_active": 8,
+   "players": 244753,
+   "growth": null,
+   "top1_share": 0.9776100804,
+   "leader": "CRAZY RVB RED VS BLUE [SHOOTER]",
+   "median_d1": 0.18,
+   "median_minutes": 19.64,
+   "new_hits": 0,
+   "score": 2.0327174277,
+   "top3": [
+    "CRAZY RVB RED VS BLUE [SHOOTER]",
+    "crazy rvb red vs blue goated",
+    "Crazy Ramp"
+   ]
+  },
+  {
+   "niche": "1c1",
+   "n_active": 3,
+   "players": 1772,
+   "growth": null,
+   "top1_share": 0.6320541761,
+   "leader": "RELOAD 1X1 1C1 1V1 1V1V1 - JSM",
+   "median_d1": 0.15,
+   "median_minutes": 19.46,
+   "new_hits": 0,
+   "score": 2.032595268,
+   "top3": [
+    "RELOAD 1X1 1C1 1V1 1V1V1 - JSM",
+    "1X1 1C1 1V1 (9011)",
+    "MEHRAS 1v1 1b1 1c1 1x1"
+   ]
+  },
+  {
+   "niche": "1x1",
+   "n_active": 3,
+   "players": 1772,
+   "growth": null,
+   "top1_share": 0.6320541761,
+   "leader": "RELOAD 1X1 1C1 1V1 1V1V1 - JSM",
+   "median_d1": 0.15,
+   "median_minutes": 19.46,
+   "new_hits": 0,
+   "score": 2.032595268,
+   "top3": [
+    "RELOAD 1X1 1C1 1V1 1V1V1 - JSM",
+    "1X1 1C1 1V1 (9011)",
+    "MEHRAS 1v1 1b1 1c1 1x1"
+   ]
+  },
+  {
+   "niche": "event",
+   "n_active": 7,
+   "players": 14048,
+   "growth": null,
+   "top1_share": 0.4051110478,
+   "leader": "GALACTUS EVENT - THE DEVOURER OF WORLDS",
+   "median_d1": 0.1,
+   "median_minutes": 12.03,
+   "new_hits": 0,
+   "score": 2.0124535278,
+   "top3": [
+    "GALACTUS EVENT - THE DEVOURER OF WORLDS",
+    "Godzilla vs Kong Boss Fight Event",
+    "SPIDER BOSS FIGHT EVENT - BOSSFIGHT"
+   ]
+  },
+  {
+   "niche": "hard",
+   "n_active": 7,
+   "players": 16156,
+   "growth": null,
+   "top1_share": 0.8702030205,
+   "leader": "HARD PARKOUR 811 ⚡ LAST JUMP",
+   "median_d1": 0.18,
+   "median_minutes": 14.78,
+   "new_hits": 0,
+   "score": 2.0052083589,
+   "top3": [
+    "HARD PARKOUR 811 ⚡ LAST JUMP",
+    "HARD PARKOUR 20 LEVELS ⭐ 9091 باركور صعب",
+    "CAR UP - Only Up with Car[HARD]"
+   ]
+  },
+  {
+   "niche": "house",
+   "n_active": 3,
+   "players": 2755,
+   "growth": null,
+   "top1_share": 0.5019963702,
+   "leader": "CLEAN THE BALL HOUSE",
+   "median_d1": 0.12,
+   "median_minutes": 37.28,
+   "new_hits": 0,
+   "score": 2.0031304413,
+   "top3": [
+    "CLEAN THE BALL HOUSE",
+    "Dream House Tycoon🏠",
+    "Fortsons House Prop Hunt 🍩"
+   ]
+  },
+  {
+   "niche": "jump",
+   "n_active": 3,
+   "players": 16495,
+   "growth": null,
+   "top1_share": 0.8523188845,
+   "leader": "HARD PARKOUR 811 ⚡ LAST JUMP",
+   "median_d1": 0.15,
+   "median_minutes": 18.24,
+   "new_hits": 0,
+   "score": 1.9089756888,
+   "top3": [
+    "HARD PARKOUR 811 ⚡ LAST JUMP",
+    "🚀+1 JUMP EVERY SECOND! (Brick Edition)",
+    "MEGA RAMP JUMP"
+   ]
+  }
+ ],
+ "niches_tag": [
+  {
+   "niche": "competitive",
+   "n_active": 46,
+   "players": 352871,
+   "growth": null,
+   "top1_share": 0.335941463,
+   "leader": "🏆 سكرمز SHHM 🏆",
+   "median_d1": 0.24,
+   "median_minutes": 19.185,
+   "new_hits": 0,
+   "score": 4.8542203547,
+   "top3": [
+    "🏆 سكرمز SHHM 🏆",
+    "TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو",
+    "Crosshair Training (Aim & Edit)🎯"
+   ]
+  },
+  {
+   "niche": "fighting",
+   "n_active": 15,
+   "players": 53392,
+   "growth": null,
+   "top1_share": 0.4668864249,
+   "leader": "Free build 1v1 [FFA]",
+   "median_d1": 0.31,
+   "median_minutes": 25.25,
+   "new_hits": 0,
+   "score": 4.5530502387,
+   "top3": [
+    "Free build 1v1 [FFA]",
+    "OG MOVEMENT FFA [GIFU]",
+    "AXLO 1V1 BUILD FIGHT [200 PUMP]"
+   ]
+  },
+  {
+   "niche": "sniper",
+   "n_active": 7,
+   "players": 5865,
+   "growth": null,
+   "top1_share": 0.294458653,
+   "leader": "🎯SNIPER ONE SHOT💥GUN GAME⭐",
+   "median_d1": 0.205,
+   "median_minutes": 23.78,
+   "new_hits": 0,
+   "score": 4.1534943628,
+   "top3": [
+    "🎯SNIPER ONE SHOT💥GUN GAME⭐",
+    "🎯SNIPER ONE SHOT 💥BATTLE",
+    "2011 Jupiter Incident"
+   ]
+  },
+  {
+   "niche": "building",
+   "n_active": 52,
+   "players": 92329,
+   "growth": null,
+   "top1_share": 0.3962027099,
+   "leader": "Wayz 1v1 Map (200 Pumps)",
+   "median_d1": 0.24,
+   "median_minutes": 20.25,
+   "new_hits": 0,
+   "score": 4.0038628339,
+   "top3": [
+    "Wayz 1v1 Map (200 Pumps)",
+    "AXLO 1V1 BUILD FIGHT [200 PUMP]",
+    "Falco 1v1 Build Fights (200 Pumps)"
+   ]
+  },
+  {
+   "niche": "practice",
+   "n_active": 118,
+   "players": 2403761,
+   "growth": null,
+   "top1_share": 0.3923214496,
+   "leader": "Piece Control 2v2 🎯",
+   "median_d1": 0.195,
+   "median_minutes": 20.005,
+   "new_hits": 0,
+   "score": 3.5693528737,
+   "top3": [
+    "Piece Control 2v2 🎯",
+    "The Pit - Free For All",
+    "1v1v1 Reload"
+   ]
+  },
+  {
+   "niche": "roguelike",
+   "n_active": 14,
+   "players": 33725,
+   "growth": null,
+   "top1_share": 0.3564121572,
+   "leader": "THE BANK HEIST [ROGUELIKE]",
+   "median_d1": 0.17,
+   "median_minutes": 31.325,
+   "new_hits": 0,
+   "score": 3.4880484267,
+   "top3": [
+    "THE BANK HEIST [ROGUELIKE]",
+    "GILLA ROGUELIKE",
+    "ESCAPE FROM PRISON [ROGUELIKE]"
+   ]
+  },
+  {
+   "niche": "training",
+   "n_active": 27,
+   "players": 28935,
+   "growth": null,
+   "top1_share": 0.3347503024,
+   "leader": "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+   "median_d1": 0.19,
+   "median_minutes": 18.6,
+   "new_hits": 0,
+   "score": 3.4489721329,
+   "top3": [
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "2v3 clutch 🌀 the Last STORM - سكرمز",
+    "1V1 مسدوع [X123]"
+   ]
+  },
+  {
+   "niche": "party world",
+   "n_active": 5,
+   "players": 401,
+   "growth": null,
+   "top1_share": 0.3765586035,
+   "leader": "KIRA PARTY ROYALE 2.0",
+   "median_d1": 0.245,
+   "median_minutes": 16.26,
+   "new_hits": 0,
+   "score": 3.2612697872,
+   "top3": [
+    "KIRA PARTY ROYALE 2.0",
+    "PARTY ROYALE HWS",
+    "🎱 The Game Room 🎯"
+   ]
+  },
+  {
+   "niche": "artistic",
+   "n_active": 3,
+   "players": 524,
+   "growth": null,
+   "top1_share": 0.4770992366,
+   "leader": "Mero's Party Piano",
+   "median_d1": 0.27,
+   "median_minutes": 18.34,
+   "new_hits": 0,
+   "score": 3.2527850732,
+   "top3": [
+    "Mero's Party Piano",
+    "Pop culture blind test (Guess the songs)",
+    "La Que Se Avecina 🏠🎬 (Montepinar)"
+   ]
+  },
+  {
+   "niche": "role playing",
+   "n_active": 30,
+   "players": 32117,
+   "growth": null,
+   "top1_share": 0.2825606377,
+   "leader": "⭐FASHION SHOW 50 PLAYERS🎭",
+   "median_d1": 0.17,
+   "median_minutes": 19.795,
+   "new_hits": 0,
+   "score": 3.1969730098,
+   "top3": [
+    "⭐FASHION SHOW 50 PLAYERS🎭",
+    "RESPECT TOWN⭐ريسبكت تاون",
+    "Airport security roleplay"
+   ]
+  },
+  {
+   "niche": "zonewars",
+   "n_active": 46,
+   "players": 259768,
+   "growth": null,
+   "top1_share": 0.4563456623,
+   "leader": "🏆 سكرمز SHHM 🏆",
+   "median_d1": 0.18,
+   "median_minutes": 22.84,
+   "new_hits": 0,
+   "score": 3.1617945489,
+   "top3": [
+    "🏆 سكرمز SHHM 🏆",
+    "TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو",
+    "2v3 clutch 🌀 the Last STORM - سكرمز"
+   ]
+  },
+  {
+   "niche": "edit course",
+   "n_active": 19,
+   "players": 73114,
+   "growth": null,
+   "top1_share": 0.7784829171,
+   "leader": "Crosshair Training (Aim & Edit)🎯",
+   "median_d1": 0.25,
+   "median_minutes": 18.73,
+   "new_hits": 0,
+   "score": 3.027116172,
+   "top3": [
+    "Crosshair Training (Aim & Edit)🎯",
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "ASCEND TRAINING 🎯 (AIM EDIT PIECE)"
+   ]
+  },
+  {
+   "niche": "pvp",
+   "n_active": 142,
+   "players": 4143259,
+   "growth": null,
+   "top1_share": 0.272467881,
+   "leader": "PILLARS",
+   "median_d1": 0.14,
+   "median_minutes": 19.595,
+   "new_hits": 0,
+   "score": 2.8635287165,
+   "top3": [
+    "PILLARS",
+    "1V1 WITH EVERY GUN",
+    "MEGA RED VS BLUE"
+   ]
+  },
+  {
+   "niche": "free for all",
+   "n_active": 112,
+   "players": 1002377,
+   "growth": null,
+   "top1_share": 0.3116392335,
+   "leader": "The Pit - Free For All",
+   "median_d1": 0.15,
+   "median_minutes": 20.315,
+   "new_hits": 0,
+   "score": 2.8110693393,
+   "top3": [
+    "The Pit - Free For All",
+    "1v1v1 Reload",
+    "1V1V1 SKINS FFA"
+   ]
+  },
+  {
+   "niche": "1v1",
+   "n_active": 100,
+   "players": 1246356,
+   "growth": null,
+   "top1_share": 0.5820391606,
+   "leader": "1V1 WITH EVERY GUN",
+   "median_d1": 0.19,
+   "median_minutes": 19.195,
+   "new_hits": 0,
+   "score": 2.8016046086,
+   "top3": [
+    "1V1 WITH EVERY GUN",
+    "1v1v1 Reload",
+    "PANDVIL Box Fights (1v1) 📦"
+   ]
+  },
+  {
+   "niche": "aim course",
+   "n_active": 15,
+   "players": 71084,
+   "growth": null,
+   "top1_share": 0.8007146475,
+   "leader": "Crosshair Training (Aim & Edit)🎯",
+   "median_d1": 0.22,
+   "median_minutes": 19.76,
+   "new_hits": 0,
+   "score": 2.7964846995,
+   "top3": [
+    "Crosshair Training (Aim & Edit)🎯",
+    "AIM EDIT PIECE & MECHANICS 🎯[PRACTICE]",
+    "ASCEND TRAINING 🎯 (AIM EDIT PIECE)"
+   ]
+  },
+  {
+   "niche": "gun game",
+   "n_active": 13,
+   "players": 72361,
+   "growth": null,
+   "top1_share": 0.642832465,
+   "leader": "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+   "median_d1": 0.17,
+   "median_minutes": 20.43,
+   "new_hits": 0,
+   "score": 2.780649311,
+   "top3": [
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯",
+    "STAR WARS GUN GAME"
+   ]
+  },
+  {
+   "niche": "squad",
+   "n_active": 3,
+   "players": 310,
+   "growth": null,
+   "top1_share": 0.5419354839,
+   "leader": "💛BIOS SQUAD - ZONE WARS🌀",
+   "median_d1": 0.42,
+   "median_minutes": 45.22,
+   "new_hits": 0,
+   "score": 2.7777349189,
+   "top3": [
+    "💛BIOS SQUAD - ZONE WARS🌀",
+    "PARTY ROYALE FAST",
+    "Only up : The Center of the Earth 🌍"
+   ]
+  },
+  {
+   "niche": "open world",
+   "n_active": 37,
+   "players": 69399,
+   "growth": null,
+   "top1_share": 0.3553653511,
+   "leader": "Lets Play RBLX",
+   "median_d1": 0.15,
+   "median_minutes": 23.38,
+   "new_hits": 0,
+   "score": 2.718922421,
+   "top3": [
+    "Lets Play RBLX",
+    "Christmas Huss Farm New Season Skin 1v1",
+    "RESPECT TOWN⭐ريسبكت تاون"
+   ]
+  },
+  {
+   "niche": "one shot",
+   "n_active": 14,
+   "players": 69973,
+   "growth": null,
+   "top1_share": 0.6647706973,
+   "leader": "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+   "median_d1": 0.17,
+   "median_minutes": 24.395,
+   "new_hits": 0,
+   "score": 2.6588162975,
+   "top3": [
+    "INFINITE SNIPER ONE SHOT GUN GAME 🎯",
+    "INFINITE ONE SHOT GUN GAME FFA 🎯",
+    "🎯SNIPER ONE SHOT💥GUN GAME⭐"
+   ]
+  },
+  {
+   "niche": "rpg",
+   "n_active": 5,
+   "players": 693,
+   "growth": null,
+   "top1_share": 0.4458874459,
+   "leader": "LYADOLL VIBE PLACE",
+   "median_d1": 0.19,
+   "median_minutes": 21.66,
+   "new_hits": 0,
+   "score": 2.6312943387,
+   "top3": [
+    "LYADOLL VIBE PLACE",
+    "ماب ار بي جي",
+    "Medieval WORLD RP"
+   ]
+  },
+  {
+   "niche": "collection",
+   "n_active": 7,
+   "players": 6302,
+   "growth": null,
+   "top1_share": 0.4377975246,
+   "leader": "Anime Dice RNG 🎲",
+   "median_d1": 0.14,
+   "median_minutes": 22.76,
+   "new_hits": 0,
+   "score": 2.4985477579,
+   "top3": [
+    "Anime Dice RNG 🎲",
+    "Anime Girl Card Collection",
+    "Melt an Egg"
+   ]
+  },
+  {
+   "niche": "boss battle",
+   "n_active": 21,
+   "players": 55736,
+   "growth": null,
+   "top1_share": 0.2811288934,
+   "leader": "BOSS SURVIVAL",
+   "median_d1": 0.115,
+   "median_minutes": 22.81,
+   "new_hits": 0,
+   "score": 2.449646789,
+   "top3": [
+    "BOSS SURVIVAL",
+    "THE BANK HEIST [ROGUELIKE]",
+    "GILLA ROGUELIKE"
+   ]
+  },
+  {
+   "niche": "2v2",
+   "n_active": 12,
+   "players": 1112955,
+   "growth": null,
+   "top1_share": 0.8473361457,
+   "leader": "Piece Control 2v2 🎯",
+   "median_d1": 0.16,
+   "median_minutes": 19.62,
+   "new_hits": 0,
+   "score": 2.4434414772,
+   "top3": [
+    "Piece Control 2v2 🎯",
+    "PILLARS DUO 2V2",
+    "Pillars Reload Duo 2v2"
+   ]
+  },
+  {
+   "niche": "3v3",
+   "n_active": 4,
+   "players": 74218,
+   "growth": null,
+   "top1_share": 0.8722277615,
+   "leader": "PILLARS TRIO",
+   "median_d1": 0.175,
+   "median_minutes": 20.435,
+   "new_hits": 0,
+   "score": 2.4134580221,
+   "top3": [
+    "PILLARS TRIO",
+    "2v3 clutch 🌀 the Last STORM - سكرمز",
+    "🐐 GO GOAT ZONE WARS"
+   ]
+  },
+  {
+   "niche": "driver simulator",
+   "n_active": 17,
+   "players": 65456,
+   "growth": null,
+   "top1_share": 0.5363603031,
+   "leader": "Winter Rockets VS Cars",
+   "median_d1": 0.135,
+   "median_minutes": 20.34,
+   "new_hits": 0,
+   "score": 2.364017556,
+   "top3": [
+    "Winter Rockets VS Cars",
+    "Moto X Freestyle🏍️ EXTREME",
+    "ROCKET LEAGUE ARENA"
+   ]
+  },
+  {
+   "niche": "fashion",
+   "n_active": 7,
+   "players": 11681,
+   "growth": null,
+   "top1_share": 0.7769026624,
+   "leader": "⭐FASHION SHOW 50 PLAYERS🎭",
+   "median_d1": 0.18,
+   "median_minutes": 17.23,
+   "new_hits": 0,
+   "score": 2.261944859,
+   "top3": [
+    "⭐FASHION SHOW 50 PLAYERS🎭",
+    "AURA SHOW 🏆 - CONCOURS D'AURA XSAM",
+    "PARTY ROYALE RVEN 2.1"
+   ]
+  },
+  {
+   "niche": "pve",
+   "n_active": 27,
+   "players": 43106,
+   "growth": null,
+   "top1_share": 0.3634992808,
+   "leader": "BOSS SURVIVAL",
+   "median_d1": 0.12,
+   "median_minutes": 26.33,
+   "new_hits": 0,
+   "score": 2.203345011,
+   "top3": [
+    "BOSS SURVIVAL",
+    "GILLA ROGUELIKE",
+    "Godzilla vs Kong Boss Fight Event"
+   ]
+  },
+  {
+   "niche": "teams",
+   "n_active": 6,
+   "players": 3747,
+   "growth": null,
+   "top1_share": 0.5511075527,
+   "leader": "🏈 FOOTBALL STARS [NEW]",
+   "median_d1": 0.14,
+   "median_minutes": 14.1,
+   "new_hits": 0,
+   "score": 2.1268384633,
+   "top3": [
+    "🏈 FOOTBALL STARS [NEW]",
+    "DOOMS DAY",
+    "2V2 ENDGAME"
+   ]
+  },
+  {
+   "niche": "difficulty: hard",
+   "n_active": 6,
+   "players": 17885,
+   "growth": null,
+   "top1_share": 0.7860777188,
+   "leader": "HARD PARKOUR 811 ⚡ LAST JUMP",
+   "median_d1": 0.16,
+   "median_minutes": 24.665,
+   "new_hits": 0,
+   "score": 2.1177835285,
+   "top3": [
+    "HARD PARKOUR 811 ⚡ LAST JUMP",
+    "Bullseye Sweat Deathrun 🎯",
+    "HARD PARKOUR 20 LEVELS ⭐ 9091 باركور صعب"
+   ]
+  },
+  {
+   "niche": "event",
+   "n_active": 5,
+   "players": 8482,
+   "growth": null,
+   "top1_share": 0.6709502476,
+   "leader": "GALACTUS EVENT - THE DEVOURER OF WORLDS",
+   "median_d1": 0.14,
+   "median_minutes": 10.53,
+   "new_hits": 0,
+   "score": 2.0667509278,
+   "top3": [
+    "GALACTUS EVENT - THE DEVOURER OF WORLDS",
+    "ASTRONOMICAL",
+    "CH1: The End Event Recreation"
+   ]
+  },
+  {
+   "niche": "boxfight",
+   "n_active": 20,
+   "players": 1155079,
+   "growth": null,
+   "top1_share": 0.8164350663,
+   "leader": "Piece Control 2v2 🎯",
+   "median_d1": 0.14,
+   "median_minutes": 17.92,
+   "new_hits": 0,
+   "score": 2.0518076275,
+   "top3": [
+    "Piece Control 2v2 🎯",
+    "MINIGAME BOX PVP 📦 100+ Minigames 👑",
+    "PANDVIL Box Fights (1v1) 📦"
+   ]
+  },
+  {
+   "niche": "just for fun",
+   "n_active": 250,
+   "players": 4189310,
+   "growth": null,
+   "top1_share": 0.2694727771,
+   "leader": "PILLARS",
+   "median_d1": 0.11,
+   "median_minutes": 20.355,
+   "new_hits": 0,
+   "score": 2.0394641056,
+   "top3": [
+    "PILLARS",
+    "1V1 WITH EVERY GUN",
+    "MEGA RED VS BLUE"
+   ]
+  },
+  {
+   "niche": "shooter",
+   "n_active": 12,
+   "players": 735677,
+   "growth": null,
+   "top1_share": 0.9853767346,
+   "leader": "MEGA RED VS BLUE",
+   "median_d1": 0.18,
+   "median_minutes": 21.08,
+   "new_hits": 0,
+   "score": 2.0337030756,
+   "top3": [
+    "MEGA RED VS BLUE",
+    "1V1 مسدوع [X123]",
+    "RIVALS PVP"
+   ]
+  },
+  {
+   "niche": "friendly",
+   "n_active": 10,
+   "players": 1309,
+   "growth": null,
+   "top1_share": 0.2941176471,
+   "leader": "CAR UP - Only Up with Car[HARD]",
+   "median_d1": 0.12,
+   "median_minutes": 10.535,
+   "new_hits": 0,
+   "score": 1.9027079735,
+   "top3": [
+    "CAR UP - Only Up with Car[HARD]",
+    "Guess The Song Throwback Edition #3",
+    "REAL LIFE IL-MOTI K (RP)"
+   ]
+  },
+  {
+   "niche": "simulator",
+   "n_active": 80,
+   "players": 547173,
+   "growth": null,
+   "top1_share": 0.5181505666,
+   "leader": "GO UP FOR BRAINROTS",
+   "median_d1": 0.12,
+   "median_minutes": 27.62,
+   "new_hits": 0,
+   "score": 1.8712500454,
+   "top3": [
+    "GO UP FOR BRAINROTS",
+    "Fight The Brainrot",
+    "Fish for secret Pets"
+   ]
+  },
+  {
+   "niche": "casual",
+   "n_active": 96,
+   "players": 532309,
+   "growth": null,
+   "top1_share": 0.5326192118,
+   "leader": "GO UP FOR BRAINROTS",
+   "median_d1": 0.125,
+   "median_minutes": 21.33,
+   "new_hits": 0,
+   "score": 1.847076422,
+   "top3": [
+    "GO UP FOR BRAINROTS",
+    "Fight The Brainrot",
+    "Fish for secret Pets"
+   ]
+  },
+  {
+   "niche": "tycoon",
+   "n_active": 64,
+   "players": 495622,
+   "growth": null,
+   "top1_share": 0.5720448245,
+   "leader": "GO UP FOR BRAINROTS",
+   "median_d1": 0.12,
+   "median_minutes": 27.365,
+   "new_hits": 0,
+   "score": 1.8267580617,
+   "top3": [
+    "GO UP FOR BRAINROTS",
+    "Fight The Brainrot",
+    "Fish for secret Pets"
+   ]
+  },
+  {
+   "niche": "deathrun",
+   "n_active": 45,
+   "players": 154599,
+   "growth": null,
+   "top1_share": 0.4758180842,
+   "leader": "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+   "median_d1": 0.11,
+   "median_minutes": 19.43,
+   "new_hits": 0,
+   "score": 1.8228519639,
+   "top3": [
+    "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+    "GLASS BRIDGE",
+    "HARD PARKOUR 811 ⚡ LAST JUMP"
+   ]
+  },
+  {
+   "niche": "sports",
+   "n_active": 6,
+   "players": 17877,
+   "growth": null,
+   "top1_share": 0.6673379202,
+   "leader": "Moto X Freestyle🏍️ EXTREME",
+   "median_d1": 0.115,
+   "median_minutes": 18.415,
+   "new_hits": 0,
+   "score": 1.8033856009,
+   "top3": [
+    "Moto X Freestyle🏍️ EXTREME",
+    "Squid Obby Car Drive",
+    "🏈 FOOTBALL STARS [NEW]"
+   ]
+  },
+  {
+   "niche": "parkour",
+   "n_active": 48,
+   "players": 138358,
+   "growth": null,
+   "top1_share": 0.531671461,
+   "leader": "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+   "median_d1": 0.115,
+   "median_minutes": 18.465,
+   "new_hits": 0,
+   "score": 1.7540789715,
+   "top3": [
+    "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+    "GLASS BRIDGE",
+    "HARD PARKOUR 811 ⚡ LAST JUMP"
+   ]
+  },
+  {
+   "niche": "race",
+   "n_active": 34,
+   "players": 80222,
+   "growth": null,
+   "top1_share": 0.4376355613,
+   "leader": "Winter Rockets VS Cars",
+   "median_d1": 0.1,
+   "median_minutes": 17.24,
+   "new_hits": 0,
+   "score": 1.7249720798,
+   "top3": [
+    "Winter Rockets VS Cars",
+    "Moto X Freestyle🏍️ EXTREME",
+    "RESPECT TOWN⭐ريسبكت تاون"
+   ]
+  },
+  {
+   "niche": "minigame",
+   "n_active": 72,
+   "players": 1960921,
+   "growth": null,
+   "top1_share": 0.5757014179,
+   "leader": "PILLARS",
+   "median_d1": 0.105,
+   "median_minutes": 18.765,
+   "new_hits": 0,
+   "score": 1.7175513436,
+   "top3": [
+    "PILLARS",
+    "MINIGAME BOX PVP 📦 100+ Minigames 👑",
+    "PILLARS (DUO)"
+   ]
+  },
+  {
+   "niche": "creatures",
+   "n_active": 25,
+   "players": 12414,
+   "growth": null,
+   "top1_share": 0.2009827614,
+   "leader": "ESCAPE PAPA'S BOSS🍕BOSS EVENTS RVB⚔️",
+   "median_d1": 0.09,
+   "median_minutes": 22.64,
+   "new_hits": 0,
+   "score": 1.7087869773,
+   "top3": [
+    "ESCAPE PAPA'S BOSS🍕BOSS EVENTS RVB⚔️",
+    "SPIDER BOSS FIGHT EVENT - BOSSFIGHT",
+    "🧟ZOMBIE TOWER TRAP DEFENSE MILITARY🪖"
+   ]
+  },
+  {
+   "niche": "heroes",
+   "n_active": 5,
+   "players": 42630,
+   "growth": null,
+   "top1_share": 0.8673938541,
+   "leader": "Relentless Battlegrounds",
+   "median_d1": 0.13,
+   "median_minutes": 20.2,
+   "new_hits": 0,
+   "score": 1.6752309024,
+   "top3": [
+    "Relentless Battlegrounds",
+    "Jujutsu Shenanigans",
+    "🐒CRAZY MONKEY ZONE WARS🤣"
+   ]
+  },
+  {
+   "niche": "battle",
+   "n_active": 22,
+   "players": 14034,
+   "growth": null,
+   "top1_share": 0.4055151774,
+   "leader": "GALACTUS EVENT - THE DEVOURER OF WORLDS",
+   "median_d1": 0.1,
+   "median_minutes": 16.97,
+   "new_hits": 0,
+   "score": 1.644344503,
+   "top3": [
+    "GALACTUS EVENT - THE DEVOURER OF WORLDS",
+    "🥇🏆🇵🇸سكرمز فلسطين رانك🇵🇸🏆🥇",
+    "Jarvy 1v1 Map (200 Pumps)"
+   ]
+  },
+  {
+   "niche": "team deathmatch",
+   "n_active": 22,
+   "players": 979373,
+   "growth": null,
+   "top1_share": 0.7401868338,
+   "leader": "MEGA RED VS BLUE",
+   "median_d1": 0.1,
+   "median_minutes": 19.035,
+   "new_hits": 0,
+   "score": 1.5983200646,
+   "top3": [
+    "MEGA RED VS BLUE",
+    "CRAZY RVB RED VS BLUE [SHOOTER]",
+    "crazy rvb red vs blue goated"
+   ]
+  },
+  {
+   "niche": "co-op",
+   "n_active": 29,
+   "players": 65295,
+   "growth": null,
+   "top1_share": 0.3743318784,
+   "leader": "CLEAN THE DESERT : EVERY LAST GRAIN",
+   "median_d1": 0.085,
+   "median_minutes": 24.8,
+   "new_hits": 0,
+   "score": 1.5818790361,
+   "top3": [
+    "CLEAN THE DESERT : EVERY LAST GRAIN",
+    "THE BANK HEIST [ROGUELIKE]",
+    "GILLA ROGUELIKE"
+   ]
+  },
+  {
+   "niche": "4v4",
+   "n_active": 3,
+   "players": 649,
+   "growth": null,
+   "top1_share": 0.6070878274,
+   "leader": "VOLT ZONE WARS [1V1 TO 4V4]",
+   "median_d1": 0.13,
+   "median_minutes": 20.84,
+   "new_hits": 0,
+   "score": 1.5730853759,
+   "top3": [
+    "VOLT ZONE WARS [1V1 TO 4V4]",
+    "💛BIOS SQUAD - ZONE WARS🌀",
+    "HAZE ZONEWARS ( 1v1 - 4v4 )"
+   ]
+  },
+  {
+   "niche": "survival horror",
+   "n_active": 56,
+   "players": 59336,
+   "growth": null,
+   "top1_share": 0.201024673,
+   "leader": "SANTA [HORROR]",
+   "median_d1": 0.08,
+   "median_minutes": 18.76,
+   "new_hits": 0,
+   "score": 1.502807436,
+   "top3": [
+    "SANTA [HORROR]",
+    "ANIMAL HOSPITAL: ANOMALY [HORROR]",
+    "2011 JUPITER INCIDENT"
+   ]
+  },
+  {
+   "niche": "timed",
+   "n_active": 3,
+   "players": 14503,
+   "growth": null,
+   "top1_share": 0.9693856443,
+   "leader": "HARD PARKOUR 811 ⚡ LAST JUMP",
+   "median_d1": 0.15,
+   "median_minutes": 17.4,
+   "new_hits": 0,
+   "score": 1.5010045413,
+   "top3": [
+    "HARD PARKOUR 811 ⚡ LAST JUMP",
+    "CAR UP - Only Up with Car[HARD]",
+    "ONLY DASH! 2 - High level parkour"
+   ]
+  },
+  {
+   "niche": "strategy",
+   "n_active": 12,
+   "players": 30114,
+   "growth": null,
+   "top1_share": 0.8116490669,
+   "leader": "CLEAN THE DESERT : EVERY LAST GRAIN",
+   "median_d1": 0.125,
+   "median_minutes": 23.015,
+   "new_hits": 0,
+   "score": 1.5008180581,
+   "top3": [
+    "CLEAN THE DESERT : EVERY LAST GRAIN",
+    "Plant Grass On Mars",
+    "CARD TWIST 🏆 BOARD GAME MINIGAME"
+   ]
+  },
+  {
+   "niche": "arena",
+   "n_active": 11,
+   "players": 121915,
+   "growth": null,
+   "top1_share": 0.9723495878,
+   "leader": "🏆 سكرمز SHHM 🏆",
+   "median_d1": 0.14,
+   "median_minutes": 18.42,
+   "new_hits": 0,
+   "score": 1.4331741002,
+   "top3": [
+    "🏆 سكرمز SHHM 🏆",
+    "🥇🏆🇵🇸سكرمز فلسطين رانك🇵🇸🏆🥇",
+    "🥇🏆🇶🇦سكرمز قطر 🇶🇦🏆🥇"
+   ]
+  },
+  {
+   "niche": "exploration",
+   "n_active": 8,
+   "players": 1412,
+   "growth": null,
+   "top1_share": 0.4305949008,
+   "leader": "World Of Trucks",
+   "median_d1": 0.095,
+   "median_minutes": 17.385,
+   "new_hits": 0,
+   "score": 1.3878830223,
+   "top3": [
+    "World Of Trucks",
+    "LYADOLL VIBE PLACE",
+    "هجوله تايم"
+   ]
+  },
+  {
+   "niche": "atmospheric",
+   "n_active": 4,
+   "players": 735,
+   "growth": null,
+   "top1_share": 0.7102040816,
+   "leader": "kenri04 1v1",
+   "median_d1": 0.13,
+   "median_minutes": 21.665,
+   "new_hits": 0,
+   "score": 1.3626451585,
+   "top3": [
+    "kenri04 1v1",
+    "Escap room horror",
+    "Doomed Space"
+   ]
+  },
+  {
+   "niche": "platformer",
+   "n_active": 4,
+   "players": 74032,
+   "growth": null,
+   "top1_share": 0.9936378863,
+   "leader": "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+   "median_d1": 0.12,
+   "median_minutes": 13.45,
+   "new_hits": 0,
+   "score": 1.2934972749,
+   "top3": [
+    "TRICK SHOT 100+ FUN 🎯(DEATHRUN PARKOUR)",
+    "EASY PARKOUR 400+ باركور ⭐",
+    "BEAT THE CLOCK PARKOUR 150+ 🔥"
+   ]
+  },
+  {
+   "niche": "funny",
+   "n_active": 19,
+   "players": 6010,
+   "growth": null,
+   "top1_share": 0.3920133111,
+   "leader": "🚀+1 JUMP EVERY SECOND! (Brick Edition)",
+   "median_d1": 0.08,
+   "median_minutes": 13.69,
+   "new_hits": 0,
+   "score": 1.249987367,
+   "top3": [
+    "🚀+1 JUMP EVERY SECOND! (Brick Edition)",
+    "DRIVING DOWNTOWN",
+    "例のミームキング"
+   ]
+  },
+  {
+   "niche": "party game",
+   "n_active": 93,
+   "players": 1710647,
+   "growth": null,
+   "top1_share": 0.6599286703,
+   "leader": "PILLARS",
+   "median_d1": 0.09,
+   "median_minutes": 20.91,
+   "new_hits": 0,
+   "score": 1.2496359433,
+   "top3": [
+    "PILLARS",
+    "PILLARS (DUO)",
+    "PILLARS DUO 2V2"
+   ]
+  },
+  {
+   "niche": "survival",
+   "n_active": 37,
+   "players": 32948,
+   "growth": null,
+   "top1_share": 0.475567561,
+   "leader": "BOSS SURVIVAL",
+   "median_d1": 0.08,
+   "median_minutes": 21.25,
+   "new_hits": 0,
+   "score": 1.2016301454,
+   "top3": [
+    "BOSS SURVIVAL",
+    "Godzilla vs Kong Boss Fight Event",
+    "Airport security roleplay"
+   ]
+  },
+  {
+   "niche": "attack",
+   "n_active": 3,
+   "players": 547,
+   "growth": null,
+   "top1_share": 0.78976234,
+   "leader": "2v2 clutch 🌀 the Last STORM - سكرمز",
+   "median_d1": 0.13,
+   "median_minutes": 12.26,
+   "new_hits": 0,
+   "score": 1.1910373007,
+   "top3": [
+    "2v2 clutch 🌀 the Last STORM - سكرمز",
+    "1v1 SIMPLE - COMPETITIVE",
+    "LAMA WARS - Guerres de zones 🌀"
+   ]
+  }
+ ]
+}
