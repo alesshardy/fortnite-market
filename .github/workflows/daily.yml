@@ -20,6 +20,7 @@ jobs:
       # Durée max de la collecte. Dépôt privé : 2 000 min/mois gratuites, donc ~55 min/jour max.
       # Dépôt public : minutes illimitées, tu peux monter à 300 (et timeout-minutes à 340).
       FNM_TIME_BUDGET_MIN: "300"
+      FNM_SWEEP_SIZE: "60000"
     steps:
       - uses: actions/checkout@v4
 
