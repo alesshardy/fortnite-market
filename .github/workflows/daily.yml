@@ -15,11 +15,11 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 340
     env:
       # Durée max de la collecte. Dépôt privé : 2 000 min/mois gratuites, donc ~55 min/jour max.
       # Dépôt public : minutes illimitées, tu peux monter à 300 (et timeout-minutes à 340).
-      FNM_TIME_BUDGET_MIN: "55"
+      FNM_TIME_BUDGET_MIN: "300"
     steps:
       - uses: actions/checkout@v4
 
