@@ -105,7 +105,7 @@ class FortniteAPI:
         status, body = await self._get(f"/islands/{code}/metrics/day", params)
         if body is None:
             return []
-        return parse_metrics(code, body)
+        return [r for r in parse_metrics(code, body) if r["date"] < str(today)]  # jour en cours = partiel
 
 
 def next_cursor(body: dict) -> str | None:
