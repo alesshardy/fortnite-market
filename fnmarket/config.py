@@ -27,7 +27,7 @@ ACTIVE_MIN_PLAYERS = _int("FNM_ACTIVE_MIN_PLAYERS", 50)
 # Une île active reste suivie chaque jour pendant ce nombre de jours après sa dernière activité.
 TRACK_DAYS = _int("FNM_TRACK_DAYS", 21)
 # Une île nouvelle (repérée après la construction du catalogue) est suivie pendant ce nombre de jours.
-NEW_ISLAND_DAYS = _int("FNM_NEW_ISLAND_DAYS", 14)
+NEW_ISLAND_DAYS = _int("FNM_NEW_ISLAND_DAYS", 21)
 # Nombre d'îles du catalogue scannées chaque jour pour repérer les nouvelles îles actives.
 SWEEP_SIZE = _int("FNM_SWEEP_SIZE", 20000)
 # Temps maximal de la collecte, en minutes (garder une marge sous la limite du workflow).

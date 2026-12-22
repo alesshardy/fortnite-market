@@ -19,7 +19,7 @@ from datetime import timedelta
 import numpy as np
 import pandas as pd
 
-from . import config, store
+from . import config, newmaps, store
 
 log = logging.getLogger("analyze")
 
@@ -342,6 +342,7 @@ def build_report():
     }
     (config.REPORTS_DIR / "latest.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1))
     pd.DataFrame(watch_csv).to_csv(config.REPORTS_DIR / "watchlist_daily.csv", index=False)
+    newmaps.write(metrics, t, catalog, ref, store.read_list(config.WATCHLIST_FILE), watch_mask, md_table)
     log.info("Rapport écrit : reports/%s.md", ref)
     return report
 
