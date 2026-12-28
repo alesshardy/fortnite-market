@@ -1,41 +1,41 @@
-# Marché Fortnite — rapport du 2026-12-26
+# Marché Fortnite — rapport du 2026-12-27
 
 ## Couverture des données
 
-- Îles connues dans le catalogue : **292,7 k**
-- Îles avec des données ce jour-là : **15500**, dont **8060** îles de créateurs actives (≥ 50 joueurs)
-- Dernière collecte : 2026-12-27, 71163 îles interrogées en 300.0 min
+- Îles connues dans le catalogue : **293,8 k**
+- Îles avec des données ce jour-là : **16425**, dont **8470** îles de créateurs actives (≥ 50 joueurs)
+- Dernière collecte : 2026-12-28, 72182 îles interrogées en 300.1 min
 - *Hausse* = moyenne des 3 derniers jours comparée aux 4 jours d'avant. *Rétention J1* = part des joueurs revenus le lendemain.
 
 ## Top 25 des îles (joueurs uniques sur la journée)
 
 | # | Île | Code | Joueurs | Connectés (moy.) | Hausse | Temps moyen | Rétention J1 |
 |---|---|---|---|---|---|---|---|
-| 1 | 🅴 Battle Royale | experience_br | 12,1 M | 475,0 k | – | 57 min | 49 % |
-| 2 | 🅴 Reload | experience_reload | 6,2 M | 217,9 k | – | 50 min | 47 % |
-| 3 | 🅴 Battle Royale First-Person | experience_brotherbouquet | 1,9 M | 45,5 k | – | 35 min | – |
-| 4 | PILLARS | 7786-0958-2481 | 1,2 M | 30,5 k | -6 % | 38 min | 33 % |
-| 5 | Piece Control 2v2 🎯 | 0148-0322-5437 | 993,7 k | 16,6 k | -3 % | 24 min | 34 % |
-| 6 | 🅴 Blitz Royale | experience_blitz | 877,1 k | 13,0 k | – | 21 min | 34 % |
-| 7 | MEGA RED VS BLUE | 8234-1352-6956 | 754,4 k | 20,1 k | -2 % | 38 min | 35 % |
-| 8 | STEAL THE BRAINROT | 3225-0366-8885 | 737,9 k | 57,9 k | +26 % | 113 min | 65 % |
-| 9 | 1V1 WITH EVERY GUN | 6155-1398-4059 | 713,1 k | 17,9 k | -4 % | 36 min | 32 % |
-| 10 | 1v1 Build Fight [Rezon] | 7835-3901-1999 | 653,9 k | 11,2 k | +3 % | 25 min | 41 % |
-| 11 | BOX PVP | 2515-6266-7600 | 615,5 k | 10,0 k | -10 % | 23 min | 31 % |
-| 12 | Piece Control 1v1 🎯 | 8298-6891-9930 | 485,1 k | 6,1 k | -5 % | 18 min | 33 % |
-| 13 | 🐐 GO GOATED! Zone Wars 🌀 | 3305-1551-7747 | 388,0 k | 8,9 k | -6 % | 33 min | 29 % |
-| 14 | 🅴 LEGO Fortnite Odyssey | playlist_juno | 384,5 k | 17,3 k | – | 65 min | 27 % |
-| 15 | The Pit - Free For All | 4590-4493-7113 | 381,5 k | 8,0 k | +8 % | 30 min | 28 % |
-| 16 | 1v1v1 Reload | 8765-4125-9209 | 371,4 k | 6,9 k | +21 % | 27 min | 31 % |
-| 17 | 1v1 Build Fights! [4.6.4] | 1832-0431-4852 | 314,2 k | 5,3 k | +13 % | 24 min | 42 % |
-| 18 | TILTED ZONE WARS ⭐ (AM) | 3729-0643-9775 | 295,8 k | 6,3 k | -13 % | 31 min | 22 % |
-| 19 | GO UP FOR BRAINROTS | 7875-7934-3852 | 282,3 k | 23,4 k | +22 % | 120 min | 68 % |
-| 20 | 🅴 Save the World | campaign | 263,7 k | 8,5 k | – | 47 min | 67 % |
-| 21 | CRAZY RVB RED VS BLUE [SHOOTER] | 2898-7886-8847 | 259,1 k | 5,7 k | +7 % | 32 min | 30 % |
-| 22 | Piece Control 3v3 🎯 | 6366-6217-9042 | 225,7 k | 3,7 k | -13 % | 23 min | 24 % |
-| 23 | the Last STORM 🌀 - 2v2 سكرمز العاصفه | 7441-9489-4182 | 214,1 k | 4,6 k | -3 % | 31 min | 39 % |
-| 24 | INFINITE SNIPER ONE SHOT GUN GAME | 5142-6525-9132 | 195,8 k | 3,7 k | -1 % | 27 min | 20 % |
-| 25 | Bed Wars | 7048-8422-2298 | 185,5 k | 6,0 k | -14 % | 47 min | 30 % |
+| 1 | 🅴 Battle Royale | experience_br | 11,8 M | 501,4 k | -3 % | 61 min | 53 % |
+| 2 | 🅴 Reload | experience_reload | 6,2 M | 225,3 k | -10 % | 52 min | 52 % |
+| 3 | 🅴 Battle Royale First-Person | experience_brotherbouquet | 1,8 M | 48,6 k | +41 % | 38 min | – |
+| 4 | PILLARS | 7786-0958-2481 | 1,2 M | 33,1 k | -5 % | 39 min | 36 % |
+| 5 | Piece Control 2v2 🎯 | 0148-0322-5437 | 1,0 M | 17,5 k | -4 % | 25 min | 38 % |
+| 6 | 🅴 Blitz Royale | experience_blitz | 892,8 k | 13,9 k | +2 % | 22 min | 36 % |
+| 7 | MEGA RED VS BLUE | 8234-1352-6956 | 762,5 k | 21,2 k | -2 % | 40 min | 38 % |
+| 8 | STEAL THE BRAINROT | 3225-0366-8885 | 744,2 k | 58,6 k | +30 % | 113 min | 71 % |
+| 9 | 1V1 WITH EVERY GUN | 6155-1398-4059 | 703,5 k | 18,7 k | -4 % | 38 min | 37 % |
+| 10 | 1v1 Build Fight [Rezon] | 7835-3901-1999 | 659,1 k | 11,1 k | +3 % | 24 min | 39 % |
+| 11 | BOX PVP | 2515-6266-7600 | 638,4 k | 10,5 k | -8 % | 24 min | 33 % |
+| 12 | Piece Control 1v1 🎯 | 8298-6891-9930 | 478,4 k | 6,2 k | -4 % | 19 min | 34 % |
+| 13 | 🐐 GO GOATED! Zone Wars 🌀 | 3305-1551-7747 | 407,3 k | 9,5 k | -2 % | 34 min | 33 % |
+| 14 | 🅴 LEGO Fortnite Odyssey | playlist_juno | 386,1 k | 18,7 k | -7 % | 70 min | 30 % |
+| 15 | The Pit - Free For All | 4590-4493-7113 | 385,9 k | 8,2 k | +10 % | 31 min | 29 % |
+| 16 | 1v1v1 Reload | 8765-4125-9209 | 354,3 k | 6,7 k | +13 % | 27 min | 32 % |
+| 17 | TILTED ZONE WARS ⭐ (AM) | 3729-0643-9775 | 313,9 k | 6,8 k | -8 % | 31 min | 26 % |
+| 18 | 1v1 Build Fights! [4.6.4] | 1832-0431-4852 | 298,2 k | 5,2 k | +10 % | 25 min | 41 % |
+| 19 | GO UP FOR BRAINROTS | 7875-7934-3852 | 278,2 k | 23,5 k | +29 % | 121 min | 74 % |
+| 20 | 🅴 Save the World | campaign | 264,0 k | 8,7 k | -3 % | 48 min | 68 % |
+| 21 | Ragdoll Super Powers | 2950-0671-7944 | 251,2 k | 5,0 k | – | 29 min | – |
+| 22 | CRAZY RVB RED VS BLUE [SHOOTER] | 2898-7886-8847 | 243,9 k | 5,6 k | +8 % | 33 min | 32 % |
+| 23 | Piece Control 3v3 🎯 | 6366-6217-9042 | 243,4 k | 4,0 k | -7 % | 24 min | 28 % |
+| 24 | the Last STORM 🌀 - 2v2 سكرمز العاصفه | 7441-9489-4182 | 219,8 k | 4,8 k | -2 % | 32 min | 41 % |
+| 25 | Bed Wars | 7048-8422-2298 | 196,0 k | 6,6 k | -12 % | 49 min | 36 % |
 
 🅴 = mode officiel Epic
 
@@ -43,46 +43,46 @@
 
 | Île | Code | Joueurs | Hausse | Temps moyen | Rétention J1 | 14 jours |
 |---|---|---|---|---|---|---|
-| CHRISTMAS ESCAPE ROOM 50+ 🎄 | 5592-6502-6965 | 21,0 k | +19964 % | 29 min | 5 % |          ▁▁█▂▂ |
-| HARD PARKOUR ⭐ 2027 DEATHRUN 🎉 باركور | 8860-6015-4568 | 78,5 k | +7957 % | 20 min | 11 % |           ▁▁▁█ |
-| DUO RELOAD CUP LATE GAME دو ريلود | 5007-0349-8052 | 98,2 k | +6691 % | 19 min | 25 % |         ▁▁▁▁▁█ |
-| 1v1v1 SKINS RELOAD FFA سكنات | 6780-4676-6946 | 13,8 k | +3047 % | 20 min | 11 % |          ▁▁▇█▅ |
-| MIDNIGHT TRAIN [HORROR] | 8782-4576-1529 | 46,8 k | +2965 % | 22 min | 8 % |           ▁▄█▅ |
-| RESPECT CITY ريسبكت سيتي | 9298-3273-5825 | 1,9 k | +2364 % | 32 min | 4 % |           ▁█▁▁ |
-| FLOWSTATE TRAINING | 0205-8083-1726 | 31,8 k | +2132 % | 23 min | 41 % |           ▁▂▃█ |
-| Natural Disaster Survival | 5995-2340-9808 | 115,1 k | +2045 % | 38 min | 17 % |         ▁▁▁▇█▅ |
-| THROW AN AXE FOR ANIMALS 🪓🐾 | 2741-7744-0959 | 8,2 k | +1384 % | 32 min | 9 % |          ▁▁▁█▅ |
-| MUSICAL CHAIRS 🎶 | 0477-1732-0485 | 5,2 k | +1361 % | 8 min | 5 % |           ▁▁▁█ |
-| Build a Brainrot | 5135-9962-2322 | 3,2 k | +1177 % | 25 min | 9 % |          ▁▁▇▄█ |
-| 1v1 ffa gift | 0972-5545-6877 | 8,0 k | +1114 % | 10 min | 3 % |        ▁▁▁▁▃▅█ |
-| DRIVE A SURRON | 6748-3943-9580 | 44,7 k | +1099 % | 18 min | 5 % |          ▁▁▃█▂ |
-| MIDNIGHT DINER [HORROR] | 8178-0018-0075 | 4,9 k | +1078 % | 21 min | 7 % |           ▁▂▆█ |
-| Super Car Parkour | 1423-3497-7083 | 1,6 k | +1005 % | 19 min | 6 % |           ▁█▄▆ |
-| Ability Craft | 2356-9105-8647 | 49,4 k | +969 % | 35 min | 15 % |        ▁▁▁▂█▆▄ |
-| Star Wars: Galactic Siege | 5003-9856-3648 | 102,4 k | +792 % | 21 min | 15 % |         ▁▁▁▁▃█ |
-| SLASH BALL [MINIGAME] | 7135-7349-6743 | 69,6 k | +729 % | 32 min | 32 % |         ▁▁▁▁▁█ |
-| CHAPTER 1 LATE GAME [ENDGAME] | 4330-1750-1393 | 8,1 k | +717 % | 15 min | 9 % |        ▁▁▁▂▄▇█ |
-| CRAZY GUN GAME ONE SHOT FFA 🎯 | 1843-4711-2041 | 1,4 k | +713 % | 16 min | 4 % |        ▁▁▁▁▅▆█ |
+| HARD PARKOUR ⭐ 2027 DEATHRUN 🎉 باركور | 8860-6015-4568 | 134,0 k | +23808 % | 23 min | 8 % |          ▁▁▁▅█ |
+| RAGDOLL ARENA | 0576-3800-4109 | 93,4 k | +19367 % | 36 min | 30 % |           ▁▁█▅ |
+| HARD PARKOUR ⭐ 3367 DEATHRUN باركور | 1602-1830-6685 | 9,2 k | +7837 % | 24 min | 4 % |       ▁▁▁▁▁█▃▆ |
+| Fair Boxfights | 9205-8847-7052 | 30,5 k | +6352 % | 16 min | 8 % |           ▁▁▂█ |
+| DUO RELOAD CUP LATE GAME دو ريلود | 5007-0349-8052 | 77,5 k | +6160 % | 25 min | 16 % |        ▁▁▁▁▁█▆ |
+| Build Your Island [TYCOON] | 9940-9407-8957 | 97,9 k | +5875 % | 48 min | 21 % |           ▁▁█▆ |
+| DON'T TRUST SANTA [HORROR] | 5016-7516-4050 | 14,3 k | +5784 % | 15 min | 6 % |           ▁▁█▆ |
+| MUSICAL CHAIRS 🎶 | 0477-1732-0485 | 8,6 k | +3432 % | 9 min | 4 % |          ▁▁▁▅█ |
+| GHOST HEIST ESCAPE [ROGUELIKE] | 5571-6245-1746 | 34,2 k | +2250 % | 30 min | 44 % |         ▁▁▁▁▃█ |
+| THROW AN AXE FOR ANIMALS 🪓🐾 | 2741-7744-0959 | 8,5 k | +2184 % | 29 min | 13 % |         ▁▁▁█▅▅ |
+| SLASH BALL [MINIGAME] | 7135-7349-6743 | 107,3 k | +1577 % | 36 min | 38 % |        ▁▁▁▁▁▅█ |
+| CUSTOM GUN PILLARS | 9661-1069-6370 | 19,3 k | +1542 % | 27 min | 23 % |           ▁▁▂█ |
+| NAUGHTY ELVES: CHRISTMAS PRANKS | 7397-1133-1915 | 6,4 k | +1272 % | 15 min | 5 % |          ▁▁▁▂█ |
+| Star Wars: Galactic Siege | 5003-9856-3648 | 76,0 k | +1229 % | 25 min | 11 % |        ▁▁▁▁▃█▆ |
+| FLOWSTATE TRAINING | 0205-8083-1726 | 79,5 k | +1210 % | 23 min | 33 % |          ▁▁▁▃█ |
+| BUILD AN ARMY! | 2764-2386-1294 | 25,2 k | +1137 % | 43 min | 17 % |           ▁▇█▄ |
+| Dream Car Collection | 3437-0417-5924 | 11,6 k | +1062 % | 19 min | 14 % |        ▁▁▁▁▁▄█ |
+| Dunk For Animals [HUSS] | 7110-9232-6070 | 12,9 k | +988 % | 37 min | 18 % |           ▁▁█▄ |
+| Botnite Chapter 4 [BOTS] [PVE] [AI] | 2602-2613-1386 | 77,7 k | +964 % | 17 min | 18 % |       ▁▁▁▁▁▁▁█ |
+| HARD PARKOUR 🎁 2306 DEATHRUN باركور | 7364-7137-6517 | 6,7 k | +911 % | 26 min | 9 % |          ▁▁▁▂█ |
 
 ## Nouvelles îles qui percent (publiées depuis moins de 30 jours)
 
 | Île | Code | Repérée le | Joueurs | Hausse | Rétention J1 |
 |---|---|---|---|---|---|
-| RAGDOLL ARENA | 0576-3800-4109 | 2026-12-25 | 144,5 k | – | 35 % |
-| Natural Disaster Survival | 5995-2340-9808 | 2026-12-21 | 115,1 k | +2045 % | 17 % |
-| 🐭 MOUSE HIDE & SEEK 🐱 | 2777-7413-8846 | 2026-12-22 | 111,1 k | +457 % | 10 % |
-| DUO RELOAD CUP LATE GAME دو ريلود | 5007-0349-8052 | 2026-12-22 | 98,2 k | +6691 % | 25 % |
-| MEGA RAMP CAR PARKOUR | 2713-2238-8873 | 2026-12-26 | 80,6 k | – | – |
-| SLASH BALL [MINIGAME] | 7135-7349-6743 | 2026-12-22 | 69,6 k | +729 % | 32 % |
-| BUILD AN ARMY! | 2764-2386-1294 | 2026-12-24 | 49,4 k | – | 18 % |
-| MIDNIGHT TRAIN [HORROR] | 8782-4576-1529 | 2026-12-24 | 46,8 k | +2965 % | 8 % |
-| FLOWSTATE TRAINING | 0205-8083-1726 | 2026-12-24 | 31,8 k | +2132 % | 41 % |
-| CRAZY RAMPS CARS | 9201-3129-1840 | 2026-12-23 | 31,2 k | +155 % | 6 % |
-| Knife For Animals | 6099-7840-7301 | 2026-12-22 | 25,4 k | +117 % | 18 % |
-| Dunk For Animals [HUSS] | 7110-9232-6070 | 2026-12-24 | 22,8 k | – | 14 % |
-| VERITY TYCOON | 3406-4844-7382 | 2026-12-24 | 21,4 k | +116672 % | 15 % |
-| 🔴 RED VS BLUE 🔵 – 100+ WEAPONS ARENA! | 4455-2000-6208 | 2026-12-25 | 21,0 k | – | – |
-| STEAL A YOUTUBER | 6341-5008-3865 | 2026-12-24 | 19,3 k | +82049 % | 7 % |
+| Ragdoll Super Powers | 2950-0671-7944 | 2026-12-27 | 251,2 k | – | – |
+| SLASH BALL [MINIGAME] | 7135-7349-6743 | 2026-12-22 | 107,3 k | +1577 % | 38 % |
+| MEGA RAMP CAR PARKOUR | 2713-2238-8873 | 2026-12-26 | 102,6 k | – | 0 % |
+| Natural Disaster Survival | 5995-2340-9808 | 2026-12-21 | 98,3 k | +175 % | 19 % |
+| RAGDOLL ARENA | 0576-3800-4109 | 2026-12-25 | 93,4 k | +19367 % | 30 % |
+| FLOWSTATE TRAINING | 0205-8083-1726 | 2026-12-24 | 79,5 k | +1210 % | 33 % |
+| DUO RELOAD CUP LATE GAME دو ريلود | 5007-0349-8052 | 2026-12-22 | 77,5 k | +6160 % | 16 % |
+| 🐭 MOUSE HIDE & SEEK 🐱 | 2777-7413-8846 | 2026-12-22 | 65,6 k | +476 % | 10 % |
+| Huss For Eggs | 9884-9758-1381 | 2026-12-21 | 47,3 k | +555 % | 19 % |
+| CRAZY RAMPS CARS | 9201-3129-1840 | 2026-12-23 | 45,3 k | +367 % | 8 % |
+| FIGHT 999999 NOOBS | 0116-9656-6893 | 2026-12-25 | 40,8 k | – | 8 % |
+| Duo Reload EndGame | 6174-2255-4810 | 2026-12-26 | 35,2 k | – | 16 % |
+| SOLO RELOAD CUP [ENDGAME]👤 | 2008-7992-9787 | 2026-12-23 | 34,8 k | +248 % | 34 % |
+| Lucy Says! [HORROR] | 1855-8773-5780 | 2026-12-23 | 34,5 k | +631 % | 6 % |
+| Fair Boxfights | 9205-8847-7052 | 2026-12-24 | 30,5 k | +6352 % | 8 % |
 
 ## Où une map « moyenne » peut vivre
 
@@ -92,61 +92,61 @@ Une map est dite **viable** si elle a eu en moyenne **≥ 200 joueurs connectés
 
 | # | Niche | Maps ≥ 200 connectés | Îles actives | Part viable | Connectés médians (viables) | Part du n°1 | Rétention J1 médiane | Temps médian | Plus petites maps viables |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1v1 | 59 | 1016 | 6 % | 484 | 14 % | 21 % | 21 min | Pandvil 1v1 Simplistic / PROTOKENS REALISTICS (1V1 -  / SCRIMS 1V1 سكرمز |
-| 2 | build | 29 | 497 | 6 % | 388 | 30 % | 24 % | 23 min | Stojka Build Fights (200 Pum / Zero Build 2v2-4v4 By H8 / SPEED 2V2V2V2V2V2V2V2V2V2 ZE |
-| 3 | pillars | 24 | 206 | 12 % | 430 | 54 % | 12 % | 24 min | THE PILLARS / THE PILLARS / BIG YAHU PILLARS PILLERS |
-| 4 | wars | 23 | 259 | 9 % | 502 | 21 % | 13 % | 23 min | Endless Zone Wars / 🌈 GAY TILTED ZONE WARS / TROLL BED WARS 🤣 |
-| 5 | fights | 21 | 243 | 9 % | 476 | 23 % | 25 % | 23 min | Stojka Build Fights (200 Pum / Pipobex 1v1 Build Fights (20 / 1V1 BUILD FIGHTS (16 PLAYERS |
-| 6 | box | 16 | 169 | 9 % | 742 | 38 % | 11 % | 19 min | FOOTBALL BOX PVP - BOX FIGHT / PANDVIL Box Fights (4v4) 📦 / 2v2v2 Piece Control Box Figh |
-| 7 | reload | 15 | 141 | 11 % | 756 | 28 % | 17 % | 24 min | SOLO SCRIMS RELOAD 1V1 سكرمز / تريو سكرمز المعرقين🏆TRIO SCR / Pillars Reload Duo 2v2 |
-| 8 | zone | 15 | 173 | 9 % | 502 | 32 % | 13 % | 23 min | Endless Zone Wars / 🌈 GAY TILTED ZONE WARS / OG DESERT ZONE WARS ⭐ |
-| 9 | duo | 14 | 74 | 19 % | 944 | 14 % | 16 % | 24 min | BED WARS DUO 2V2 / PILLARS DUO / Pillars Reload Duo 2v2 |
-| 10 | 2v2 | 13 | 66 | 20 % | 457 | 53 % | 14 % | 20 min | 2V2 2vs2 2 v 2 2 vs 2 og / Zero Build 2v2-4v4 By H8 / BED WARS DUO 2V2 |
-| 11 | red | 13 | 158 | 8 % | 376 | 51 % | 12 % | 21 min | NEW COMBAT - KPOP - RED VS Y / RED VS BLUE VS BRAINROTS 🔴🔵 / Doom Red vs Blue |
-| 12 | ffa | 13 | 289 | 4 % | 415 | 8 % | 14 % | 21 min | CHAPTER 6 FFA [FREE FOR ALL] / Free build 1v1 [FFA] / PRO FFA |
-| 13 | escape | 13 | 324 | 4 % | 418 | 12 % | 6 % | 21 min | KPOP ESCAPE [ROGUELIKE] / GHOST HEIST ESCAPE [ROGUELIK / ESCAPE BARRY 2 FALL GUYS [Ob |
-| 14 | roguelike | 12 | 131 | 9 % | 465 | 16 % | 16 % | 36 min | KPOP ESCAPE [ROGUELIKE] / GHOST HEIST ESCAPE [ROGUELIK / SQUID GAME ESCAPE [ROGUELIKE |
-| 15 | piece | 12 | 136 | 9 % | 650 | 44 % | 24 % | 21 min | Aim Edit Piece 1v1🎯 [Ranked  / Crosshair Training (Aim Edit / 7PANS AIM EDIT PIECE COMP &  |
-| 16 | pvp | 12 | 151 | 8 % | 742 | 46 % | 12 % | 20 min | FOOTBALL BOX PVP - BOX FIGHT / DUO BOX PVP - BOX FIGHTS (2V / Gacha PvP Battle -ガチャ乱闘場- |
-| 17 | infinite | 11 | 106 | 10 % | 831 | 27 % | 15 % | 23 min | Infinite island Tycoon / INFINITE MEGA CITY / INFINITE 1V1 RELOAD SCRIMS س |
-| 18 | blue | 11 | 149 | 7 % | 390 | 53 % | 11 % | 21 min | RED VS BLUE VS BRAINROTS 🔴🔵 / Doom Red vs Blue / HEROES VS VILLAINS 🦸 RED VS  |
-| 19 | edit | 11 | 170 | 6 % | 538 | 26 % | 22 % | 20 min | Aim Edit Piece 1v1🎯 [Ranked  / FREEBUILD MAP EDIT BOTS TRAI / Crosshair Training (Aim Edit |
-| 20 | scrims | 10 | 42 | 24 % | 315 | 20 % | 24 % | 27 min | سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM / SCRIMS 1V1 سكرمز / سكرمز فلسطين🥇🏆 🇵🇸 Palestine  |
-| 21 | 4v4 | 9 | 46 | 20 % | 400 | 32 % | 19 % | 24 min | PROTOKENS REALISTICS (1V1 -  / Zero Build 2v2-4v4 By H8 / PILLARS SQUAD 4V4 |
-| 22 | realistics | 9 | 47 | 19 % | 1,2 k | 29 % | 14 % | 20 min | PROTOKENS REALISTICS (1V1 -  / Rapid Realistics 1v1 🎯 / 1V2 CLUTCH REALISTICS 🎯 MART |
-| 23 | aim | 9 | 143 | 6 % | 538 | 30 % | 24 % | 22 min | Aim Edit Piece 1v1🎯 [Ranked  / Crosshair Training (Aim Edit / 7PANS AIM EDIT PIECE COMP &  |
-| 24 | tycoon | 9 | 329 | 3 % | 524 | 27 % | 10 % | 30 min | Infinite island Tycoon / SWAT TYCOON🚔 / MY PRISON CELL [TYCOON] |
-| 25 | endgame | 8 | 51 | 16 % | 884 | 25 % | 14 % | 20 min | TRIO CUP ZONE WARS [ENDGAME] / 🏆 سولو ريلود SOLO RELOAD END / RELOAD CUP ENDGAME 🏆 بطولة ا |
+| 1 | 1v1 | 60 | 1039 | 6 % | 453 | 14 % | 23 % | 22 min | RAPID BOXFIGHTS 1v1 🎯 / Pandvil 1v1 Simplistic / SCRIMS 1V1 سكرمز |
+| 2 | build | 30 | 525 | 6 % | 403 | 31 % | 25 % | 23 min | Stojka Build Fights (200 Pum / Free build 1v1 [FFA] / Zero Build 2v2-4v4 By H8 |
+| 3 | pillars | 28 | 220 | 13 % | 366 | 54 % | 14 % | 25 min | THE PILLERS pillars pilers p / GAY ZESTY PILLARS PILLERS PI / ONE SHOT PILLARS [INFINITE] |
+| 4 | wars | 25 | 266 | 9 % | 511 | 21 % | 14 % | 24 min | EDIT PUMP WARS / STAR WARS TYCOON / Endless Zone Wars |
+| 5 | fights | 21 | 248 | 8 % | 527 | 21 % | 25 % | 23 min | Stojka Build Fights (200 Pum / 1v1 Build Fights📝[FOCUS] [Ho / Pipobex 1v1 Build Fights (20 |
+| 6 | reload | 18 | 151 | 12 % | 643 | 25 % | 19 % | 24 min | reload FFA marvels1 / INFINITE 1V1 RELOAD SCRIMS س / تريو سكرمز المعرقين🏆TRIO SCR |
+| 7 | box | 16 | 179 | 9 % | 792 | 39 % | 14 % | 20 min | FOOTBALL BOX PVP - BOX FIGHT / 2v2v2 Piece Control Box Figh / PANDVIL Box Fights (4v4) 📦 |
+| 8 | duo | 15 | 82 | 18 % | 945 | 15 % | 17 % | 24 min | PILLARS DUO / Pillars Reload Duo 2v2 / BED WARS DUO 2V2 |
+| 9 | zone | 15 | 180 | 8 % | 543 | 32 % | 15 % | 24 min | Endless Zone Wars / 🌈 GAY TILTED ZONE WARS / OG DESERT ZONE WARS ⭐ |
+| 10 | 2v2 | 13 | 74 | 18 % | 474 | 53 % | 12 % | 20 min | 2V2 2vs2 2 v 2 2 vs 2 og / Zero Build 2v2-4v4 By H8 / Pillars Reload Duo 2v2 |
+| 11 | ffa | 13 | 295 | 4 % | 375 | 8 % | 15 % | 22 min | reload FFA marvels1 / PRO FFA / Free build 1v1 [FFA] |
+| 12 | escape | 13 | 343 | 4 % | 438 | 15 % | 7 % | 22 min | KPOP ESCAPE [ROGUELIKE] / +1 Jump Squishy Escape! 🚀 / ESCAPE BARRY 2 FALL GUYS [Ob |
+| 13 | piece | 12 | 138 | 9 % | 618 | 45 % | 24 % | 21 min | Aim Edit Piece 1v1🎯 [Ranked  / Crosshair Training (Aim Edit / 7PANS AIM EDIT PIECE COMP &  |
+| 14 | roguelike | 12 | 139 | 9 % | 605 | 19 % | 17 % | 37 min | KPOP ESCAPE [ROGUELIKE] / SQUID GAME ESCAPE [ROGUELIKE / HEROES ESCAPE [ROGUELIKE] |
+| 15 | pvp | 12 | 156 | 8 % | 792 | 46 % | 14 % | 21 min | FOOTBALL BOX PVP - BOX FIGHT / Gacha PvP Battle -ガチャ乱闘場- / DUO BOX PVP - BOX FIGHTS (2V |
+| 16 | edit | 12 | 166 | 7 % | 453 | 26 % | 24 % | 21 min | EDIT PUMP WARS / Aim Edit Piece 1v1🎯 [Ranked  / FREEBUILD MAP EDIT BOTS TRAI |
+| 17 | red | 12 | 168 | 7 % | 391 | 52 % | 12 % | 22 min | NEW COMBAT - KPOP - RED VS Y / HEROES VS VILLAINS 🦸 RED VS  / SCARY RED VS BLUE 🔴🔵 |
+| 18 | infinite | 11 | 114 | 10 % | 833 | 24 % | 18 % | 23 min | ONE SHOT PILLARS [INFINITE] / Infinite island Tycoon / INFINITE 1V1 RELOAD SCRIMS س |
+| 19 | horror | 11 | 544 | 2 % | 437 | 9 % | 4 % | 18 min | MONSTER INVASION [SIREN HEAD / IT WANTS IN [HORROR] / CHRISTMAS GRILLA [HORROR] |
+| 20 | scrims | 10 | 41 | 24 % | 342 | 21 % | 26 % | 27 min | SCRIMS 1V1 سكرمز / سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM / سكرمز فلسطين🥇🏆 🇵🇸 Palestine  |
+| 21 | endgame | 10 | 54 | 19 % | 820 | 23 % | 17 % | 21 min | TRIO CUP ZONE WARS [ENDGAME] / 🏆 سولو ريلود SOLO RELOAD END / SOLO RELOAD CUP [ENDGAME]👤 |
+| 22 | blue | 10 | 157 | 6 % | 698 | 53 % | 12 % | 21 min | HEROES VS VILLAINS 🦸 RED VS  / SCARY RED VS BLUE 🔴🔵 / SECRET RED VS BLUE 🔴🔵 |
+| 23 | tycoon | 10 | 351 | 3 % | 330 | 32 % | 12 % | 32 min | STAR WARS TYCOON / SWAT TYCOON🚔 / Brainrot Card Tycoon |
+| 24 | 4v4 | 9 | 49 | 18 % | 445 | 31 % | 22 % | 26 min | Zero Build 2v2-4v4 By H8 / PROTOKENS REALISTICS (1V1 -  / PILLARS SQUAD 4V4 |
+| 25 | realistics | 9 | 49 | 18 % | 1,3 k | 28 % | 17 % | 21 min | PROTOKENS REALISTICS (1V1 -  / Rapid Realistics 1v1 🎯 / 1V2 CLUTCH REALISTICS 🎯 MART |
 
 ## Maps viables par tag
 
 | # | Niche | Maps ≥ 200 connectés | Îles actives | Part viable | Connectés médians (viables) | Part du n°1 | Rétention J1 médiane | Temps médian | Plus petites maps viables |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | just for fun | 131 | 3112 | 4 % | 481 | 10 % | 10 % | 22 min | EASY GLASS BRIDGE SQUID GAME / NEW COMBAT - KPOP - RED VS Y / RED VS BLUE VS BRAINROTS 🔴🔵 |
-| 2 | practice | 104 | 1565 | 7 % | 618 | 9 % | 19 % | 21 min | CHAPTER 6 FFA [FREE FOR ALL] / 1vs1 UNC 1 v 1 1v1v1 1 vs 1  / Endless Zone Wars |
-| 3 | pvp | 98 | 1479 | 7 % | 496 | 11 % | 13 % | 21 min | CHAPTER 6 FFA [FREE FOR ALL] / NEW COMBAT - KPOP - RED VS Y / 1vs1 UNC 1 v 1 1v1v1 1 vs 1  |
-| 4 | free for all | 65 | 1320 | 5 % | 449 | 9 % | 14 % | 21 min | THE PILLARS / CHAPTER 6 FFA [FREE FOR ALL] / NEW COMBAT - KPOP - RED VS Y |
-| 5 | 1v1 | 59 | 1255 | 5 % | 484 | 13 % | 20 % | 21 min | 1vs1 UNC 1 v 1 1v1v1 1 vs 1  / Pandvil 1v1 Simplistic / Stojka Build Fights (200 Pum |
-| 6 | zonewars | 49 | 448 | 11 % | 600 | 17 % | 15 % | 24 min | سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM / Endless Zone Wars / 🌈 GAY TILTED ZONE WARS |
-| 7 | party game | 48 | 1014 | 5 % | 466 | 30 % | 8 % | 22 min | THE PILLARS / THE PILLARS / Party Murder 4Fun |
-| 8 | minigame | 45 | 826 | 5 % | 393 | 35 % | 8 % | 21 min | THE PILLARS / TRICK SHOT PARKOUR 100+ 🎯 / THE PILLARS |
-| 9 | casual | 43 | 1306 | 3 % | 736 | 21 % | 10 % | 24 min | Jump For Dumplings / Phantom Investigation [REIMA / 🎄 Tuff's Club 🎄 |
-| 10 | tycoon | 42 | 1019 | 4 % | 500 | 25 % | 10 % | 26 min | Infinite island Tycoon / SWAT TYCOON🚔 / TROLL BED WARS 🤣 |
-| 11 | simulator | 41 | 1246 | 3 % | 645 | 23 % | 10 % | 26 min | Jump For Dumplings / SHADOW RP 🌆 / Infinite island Tycoon |
-| 12 | competitive | 39 | 575 | 7 % | 511 | 22 % | 19 % | 20 min | سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM / Endless Zone Wars / SCRIMS 1V1 سكرمز |
-| 13 | boxfight | 33 | 295 | 11 % | 710 | 24 % | 12 % | 18 min | Pandvil 1v1 Simplistic / Legends Landing / FOOTBALL BOX PVP - BOX FIGHT |
-| 14 | role playing | 24 | 421 | 6 % | 579 | 12 % | 14 % | 25 min | SHADOW RP 🌆 / 🎄 Tuff's Club 🎄 / INFINITE MEGA CITY |
-| 15 | deathrun | 24 | 668 | 4 % | 411 | 9 % | 8 % | 20 min | TRICK SHOT PARKOUR 100+ 🎯 / EASY GLASS BRIDGE SQUID GAME / KPOP ESCAPE [ROGUELIKE] |
-| 16 | 2v2 | 23 | 177 | 13 % | 603 | 40 % | 17 % | 22 min | 2V2 2vs2 2 v 2 2 vs 2 og / Zero Build 2v2-4v4 By H8 / SPEED 2V2V2V2V2V2V2V2V2V2 ZE |
-| 17 | building | 23 | 741 | 3 % | 564 | 26 % | 22 % | 21 min | Pandvil 1v1 Simplistic / Stojka Build Fights (200 Pum / Pipobex 1v1 Build Fights (20 |
-| 18 | race | 19 | 390 | 5 % | 476 | 10 % | 10 % | 19 min | INFINITE MEGA CITY / RAMP CARS / Grand City⭐قراند سيتي |
-| 19 | co-op | 18 | 393 | 5 % | 433 | 9 % | 10 % | 26 min | KPOP ESCAPE [ROGUELIKE] / GHOST HEIST ESCAPE [ROGUELIK / CLEAN THE MOON! |
-| 20 | team deathmatch | 17 | 270 | 6 % | 407 | 41 % | 12 % | 21 min | NEW COMBAT - KPOP - RED VS Y / RED VS BLUE VS BRAINROTS 🔴🔵 / Doom Red vs Blue |
-| 21 | battle | 16 | 228 | 7 % | 315 | 14 % | 10 % | 18 min | THE PILLARS / BALLISTIC BATTLEFIELD / سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM |
-| 22 | open world | 16 | 462 | 3 % | 399 | 8 % | 12 % | 24 min | SHADOW RP 🌆 / SWAT TYCOON🚔 / INFINITE MEGA CITY |
-| 23 | duo | 15 | 97 | 15 % | 457 | 60 % | 12 % | 20 min | Legends Landing / 2V2 2vs2 2 v 2 2 vs 2 og / SPEED 2V2V2V2V2V2V2V2V2V2 ZE |
-| 24 | action | 14 | 298 | 5 % | 306 | 19 % | 9 % | 18 min | RED VS BLUE VS BRAINROTS 🔴🔵 / Relentless Battlegrounds / 🔴 RED VS BLUE 🔵 – 100+ WEAPO |
-| 25 | survival horror | 14 | 620 | 2 % | 414 | 14 % | 5 % | 18 min | 🧟🧟🧟 ZOMBIES DESERT (CO-OP) Z / Horror stories [the Hob] / IMPOSTOR |
+| 1 | just for fun | 149 | 3225 | 5 % | 411 | 11 % | 11 % | 23 min | BAYSIDE CITY🏠 / 🎲 GAME OF PAIN 2 🤬 - Holiday / THE PILLERS pillars pilers p |
+| 2 | practice | 109 | 1623 | 7 % | 630 | 9 % | 20 % | 21 min | reload FFA marvels1 / EDIT PUMP WARS / Pandvil 1v1 Simplistic |
+| 3 | pvp | 105 | 1533 | 7 % | 498 | 11 % | 15 % | 22 min | RAPID BOXFIGHTS 1v1 🎯 / THE PILLERS pillars pilers p / EDIT PUMP WARS |
+| 4 | free for all | 69 | 1360 | 5 % | 407 | 9 % | 16 % | 22 min | reload FFA marvels1 / EDIT PUMP WARS / Relentless Battlegrounds |
+| 5 | 1v1 | 61 | 1305 | 5 % | 431 | 13 % | 21 % | 21 min | RAPID BOXFIGHTS 1v1 🎯 / Pandvil 1v1 Simplistic / 1vs1 UNC 1 v 1 1v1v1 1 vs 1  |
+| 6 | party game | 56 | 1072 | 5 % | 421 | 31 % | 10 % | 22 min | BAYSIDE CITY🏠 / MONSTER INVASION [SIREN HEAD / 🎲 GAME OF PAIN 2 🤬 - Holiday |
+| 7 | casual | 52 | 1362 | 4 % | 635 | 22 % | 12 % | 25 min | BAYSIDE CITY🏠 / BRAINROT TOWER DEFENSE / Room Simulator 🎁 |
+| 8 | zonewars | 51 | 452 | 11 % | 543 | 17 % | 19 % | 24 min | reload FFA marvels1 / SCRIMS 1V1 سكرمز / سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM |
+| 9 | simulator | 51 | 1302 | 4 % | 411 | 24 % | 12 % | 28 min | BRAINROT TOWER DEFENSE / Room Simulator 🎁 / STAR WARS TYCOON |
+| 10 | minigame | 49 | 862 | 6 % | 403 | 35 % | 10 % | 21 min | 🎲 GAME OF PAIN 2 🤬 - Holiday / THE PILLERS pillars pilers p / ONE SHOT PILLARS [INFINITE] |
+| 11 | tycoon | 47 | 1060 | 4 % | 457 | 26 % | 12 % | 28 min | BRAINROT TOWER DEFENSE / STAR WARS TYCOON / STEAL A YOUTUBER |
+| 12 | competitive | 44 | 613 | 7 % | 521 | 21 % | 21 % | 20 min | RAPID BOXFIGHTS 1v1 🎯 / SCRIMS 1V1 سكرمز / Stojka Build Fights (200 Pum |
+| 13 | boxfight | 36 | 310 | 12 % | 702 | 24 % | 13 % | 19 min | RAPID BOXFIGHTS 1v1 🎯 / EDIT PUMP WARS / Pandvil 1v1 Simplistic |
+| 14 | role playing | 28 | 455 | 6 % | 531 | 13 % | 15 % | 25 min | BAYSIDE CITY🏠 / MONSTER INVASION [SIREN HEAD / Room Simulator 🎁 |
+| 15 | 2v2 | 24 | 188 | 13 % | 524 | 40 % | 19 % | 21 min | Lets Play RBLX / 2V2 2vs2 2 v 2 2 vs 2 og / Zero Build 2v2-4v4 By H8 |
+| 16 | deathrun | 24 | 689 | 3 % | 496 | 10 % | 9 % | 20 min | KPOP ESCAPE [ROGUELIKE] / EASY GLASS BRIDGE SQUID GAME / Only Up Chapter 2! 🌌 |
+| 17 | building | 24 | 759 | 3 % | 604 | 26 % | 23 % | 21 min | Pandvil 1v1 Simplistic / Stojka Build Fights (200 Pum / Pipobex 1v1 Build Fights (20 |
+| 18 | co-op | 22 | 436 | 5 % | 478 | 11 % | 10 % | 25 min | SCALE / KPOP ESCAPE [ROGUELIKE] / IT WANTS IN [HORROR] |
+| 19 | race | 21 | 409 | 5 % | 428 | 11 % | 12 % | 19 min | REAL DRIFT - OPEN WORLD ドリフト / THA BRONX / 🌲FOREST ROAD🌲 |
+| 20 | survival horror | 21 | 659 | 3 % | 294 | 14 % | 6 % | 18 min | MONSTER INVASION [SIREN HEAD / SCALE / FNAF - Night Shift Survival |
+| 21 | open world | 20 | 483 | 4 % | 365 | 23 % | 14 % | 25 min | REAL DRIFT - OPEN WORLD ドリフト / Lets Play RBLX / THA BRONX |
+| 22 | escape | 18 | 743 | 2 % | 393 | 9 % | 5 % | 19 min | MONSTER INVASION [SIREN HEAD / FNAF - Night Shift Survival / CHRISTMAS GRILLA [HORROR] |
+| 23 | duo | 16 | 113 | 14 % | 523 | 59 % | 15 % | 22 min | Legends Landing / 2V2 2vs2 2 v 2 2 vs 2 og / SPEED 2V2V2V2V2V2V2V2V2V2 ZE |
+| 24 | battle | 16 | 241 | 7 % | 334 | 14 % | 11 % | 18 min | SCRIMS 1V1 سكرمز / سكرمز فرنسا 🥇🏆🇫🇷FRANCE SCRIM / THE PILLARS |
+| 25 | team deathmatch | 16 | 281 | 6 % | 592 | 41 % | 12 % | 22 min | NEW COMBAT - KPOP - RED VS Y / HEROES VS VILLAINS 🦸 RED VS  / SCARY RED VS BLUE 🔴🔵 |
 
 ## Comment lire le score d'opportunité
 
@@ -156,92 +156,92 @@ Le score monte quand il y a **beaucoup de joueurs**, que la niche **progresse**,
 
 | # | Niche | Îles actives | Joueurs | Hausse | Part du n°1 | Leader | Rétention J1 médiane | Temps médian | Nouvelles qui percent | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | katoo | 3 | 23,3 k | +241 % | 50 % | TRAINING ARENA 🎯 AIM EDIT PIECE [KATOO] | 35 % | 24 min | 0 | 10.23 |
-| 2 | vibe | 7 | 15,1 k | +45 % | 33 % | Vibe Place | 38 % | 33 min | 0 | 7.58 |
-| 3 | aura | 15 | 28,1 k | +71 % | 46 % | AURA PILLARS | 20 % | 30 min | 0 | 7.33 |
-| 4 | wave | 4 | 525 | +99 % | 35 % | HORDE RUSH - THE LAST WAVE - | 21 % | 24 min | 0 | 7.11 |
-| 5 | pixel | 4 | 1,7 k | +98 % | 52 % | Build Your Pixel Island | 50 % | 17 min | 0 | 7.09 |
-| 6 | 4v4 | 46 | 304,6 k | +36 % | 32 % | PRO ZONE WARS (1V1 TO 4V4) | 19 % | 24 min | 0 | 6.30 |
-| 7 | collection | 8 | 52,3 k | +988 % | 84 % | MONSTER COLLECTION 🎲 | 25 % | 37 min | 0 | 6.15 |
-| 8 | flag | 4 | 5,9 k | +91 % | 51 % | GUESS THE FLAG 🔎OBBY 🚩 | 15 % | 23 min | 1 | 6.08 |
-| 9 | pro | 64 | 284,0 k | +33 % | 34 % | PRO ZONE WARS (1V1 TO 4V4) | 24 % | 22 min | 0 | 5.90 |
-| 10 | panic | 3 | 1,8 k | +76 % | 61 % | PANIC 1V1 BUILD FIGHTS (200 PUMPS) | 26 % | 22 min | 0 | 5.88 |
-| 11 | rapid | 17 | 244,1 k | +22 % | 35 % | Rapid Realistics 2v2 🎯(speed) | 17 % | 20 min | 0 | 5.87 |
-| 12 | cash | 7 | 65,0 k | +809 % | 90 % | CASH CITY | 20 % | 40 min | 0 | 5.75 |
-| 13 | scrims | 42 | 273,2 k | +5 % | 20 % | 🏆 سكرمز المعرقين SOLO SCRIMS RELOAD 🏆 | 24 % | 27 min | 1 | 5.69 |
-| 14 | martoz | 6 | 91,8 k | +3 % | 48 % | 1V2 CLUTCH REALISTICS 🎯 MARTOZ 2V1 DUO | 30 % | 23 min | 0 | 5.63 |
-| 15 | cup | 39 | 547,5 k | +2 % | 27 % | TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو | 22 % | 21 min | 2 | 5.62 |
-| 16 | holiday | 3 | 11,3 k | +49 % | 65 % | HOLIDAY RED VS BLUE | 19 % | 26 min | 0 | 5.59 |
-| 17 | wizard | 3 | 870 | +544 % | 68 % | +1 Wizard Evolution | 27 % | 33 min | 0 | 5.55 |
-| 18 | heist | 23 | 47,5 k | +9 % | 28 % | THE BANK HEIST [ROGUELIKE] | 24 % | 41 min | 0 | 5.42 |
-| 19 | squad | 14 | 98,8 k | +111 % | 46 % | PILLARS SQUAD | 11 % | 28 min | 0 | 5.38 |
-| 20 | zero | 68 | 123,8 k | +40 % | 18 % | Rapid Zero Build 2v2 🎯 | 16 % | 27 min | 1 | 5.30 |
-| 21 | slash | 3 | 70,0 k | +597 % | 99 % | SLASH BALL [MINIGAME] | 22 % | 26 min | 1 | 5.29 |
-| 22 | respect | 3 | 7,9 k | +105 % | 72 % | RESPECT TOWN⭐ريسبكت تاون | 15 % | 32 min | 0 | 5.24 |
-| 23 | pve | 4 | 11,8 k | +10 % | 45 % | Botnite Royale [BOTS] [PVE] [AI] | 20 % | 26 min | 0 | 5.23 |
-| 24 | party | 113 | 145,7 k | +23 % | 21 % | LYADOLL PARTY | 37 % | 58 min | 0 | 5.22 |
-| 25 | life | 26 | 11,1 k | +75 % | 38 % | Make a Life | 16 % | 24 min | 0 | 5.21 |
+| 1 | katoo | 3 | 22,4 k | +53 % | 50 % | Party Minigames 🎉 [Pillars][Fun][Katoo] | 36 % | 24 min | 0 | 7.78 |
+| 2 | collection | 7 | 53,2 k | +108 % | 74 % | MONSTER COLLECTION 🎲 | 35 % | 63 min | 0 | 7.44 |
+| 3 | sword | 3 | 750 | +169 % | 44 % | +1 SWORD EVOLUTION | 30 % | 34 min | 0 | 7.17 |
+| 4 | scrims | 41 | 291,5 k | +13 % | 21 % | 🏆 سكرمز المعرقين SOLO SCRIMS RELOAD 🏆 | 26 % | 27 min | 1 | 6.19 |
+| 5 | cup | 44 | 582,4 k | +15 % | 25 % | TRIO RELOAD CUP ENDGAME 🏆 ريلود التريو | 23 % | 22 min | 2 | 6.06 |
+| 6 | late | 17 | 225,7 k | +101 % | 34 % | DUO RELOAD CUP LATE GAME دو ريلود | 12 % | 21 min | 2 | 5.92 |
+| 7 | rapid | 16 | 242,0 k | -1 % | 33 % | Rapid Realistics 2v2 🎯(speed) | 24 % | 22 min | 0 | 5.78 |
+| 8 | flag | 6 | 4,6 k | +105 % | 43 % | TMNT CAPTURE THE FLAG 🚩 | 16 % | 15 min | 0 | 5.66 |
+| 9 | heist | 26 | 69,9 k | +41 % | 49 % | GHOST HEIST ESCAPE [ROGUELIKE] | 24 % | 38 min | 0 | 5.63 |
+| 10 | pve | 4 | 84,1 k | +248 % | 92 % | Botnite Chapter 4 [BOTS] [PVE] [AI] | 22 % | 24 min | 0 | 5.57 |
+| 11 | slash | 3 | 107,7 k | +1347 % | 100 % | SLASH BALL [MINIGAME] | 24 % | 26 min | 1 | 5.47 |
+| 12 | klaus | 3 | 17,3 k | +9 % | 49 % | KLAUS 1v1 BUILD FIGHT | 34 % | 20 min | 0 | 5.41 |
+| 13 | vibe | 7 | 15,3 k | +2 % | 36 % | Vibe Place | 42 % | 30 min | 0 | 5.17 |
+| 14 | storm | 23 | 496,6 k | -1 % | 44 % | the Last STORM 🌀 - 2v2 سكرمز العاصفه | 25 % | 27 min | 0 | 5.14 |
+| 15 | royal | 28 | 8,5 k | +17 % | 17 % | Party Royal Seven | 36 % | 64 min | 0 | 5.13 |
+| 16 | martoz | 5 | 97,1 k | -9 % | 48 % | 1V2 CLUTCH REALISTICS 🎯 MARTOZ 2V1 DUO | 26 % | 25 min | 0 | 5.08 |
+| 17 | wizard | 3 | 1,2 k | +45 % | 52 % | +1 Wizard Evolution | 32 % | 42 min | 0 | 5.07 |
+| 18 | endless | 13 | 46,6 k | -2 % | 33 % | Endless Zone Wars | 24 % | 21 min | 0 | 5.05 |
+| 19 | card | 16 | 15,0 k | +4 % | 27 % | Brainrot Card Tycoon | 32 % | 52 min | 0 | 4.97 |
+| 20 | contest | 8 | 7,6 k | +24 % | 47 % | 👑Fashion Show - PALME - Skin Contest🎭 | 23 % | 33 min | 0 | 4.93 |
+| 21 | freebuild | 52 | 170,7 k | +22 % | 44 % | Aim Edit Piece Freebuild WARMUP PRACTICE | 28 % | 20 min | 0 | 4.92 |
+| 22 | scrim | 3 | 2,4 k | +16 % | 43 % | ALL GUNS ZONEWAR 1v1v1 PRO SCRIM 3V3 CUP | 30 % | 35 min | 0 | 4.92 |
+| 23 | training | 104 | 451,2 k | +11 % | 29 % | MECHANICS TRAINING V5 🎯 | 27 % | 22 min | 1 | 4.85 |
+| 24 | 2v2v2 | 10 | 42,0 k | +1 % | 42 % | 2v2v2 Piece Control Box Fights Arenas | 23 % | 30 min | 0 | 4.85 |
+| 25 | holiday | 4 | 10,2 k | +11 % | 55 % | HOLIDAY RED VS BLUE | 24 % | 24 min | 0 | 4.77 |
 
 ## Niches par tag
 
 | # | Niche | Îles actives | Joueurs | Hausse | Part du n°1 | Leader | Rétention J1 médiane | Temps médian | Nouvelles qui percent | Score |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | hub | 8 | 8,2 k | +142 % | 76 % | 1V1 PRONOTE build fight | 18 % | 27 min | 0 | 5.26 |
-| 2 | aim course | 182 | 767,6 k | +10 % | 23 % | Ranked Aim Edit Piece 1v1 Practice 🎯 | 23 % | 21 min | 1 | 4.74 |
-| 3 | party world | 84 | 93,5 k | +20 % | 32 % | LYADOLL PARTY | 30 % | 41 min | 0 | 4.68 |
-| 4 | edit course | 218 | 842,2 k | +9 % | 21 % | Ranked Aim Edit Piece 1v1 Practice 🎯 | 24 % | 20 min | 1 | 4.67 |
-| 5 | rpg | 51 | 105,0 k | +71 % | 47 % | BUILD AN ARMY! | 14 % | 28 min | 2 | 4.37 |
-| 6 | training | 248 | 822,9 k | +8 % | 26 % | the Last STORM 🌀 - 2v2 سكرمز العاصفه | 21 % | 20 min | 1 | 4.32 |
-| 7 | 1v1 | 1255 | 5,7 M | +1 % | 13 % | 1V1 WITH EVERY GUN | 20 % | 21 min | 5 | 4.03 |
-| 8 | single player | 45 | 17,1 k | +40 % | 20 % | OG MOVEMENT TILTED المشية القديمة | 14 % | 14 min | 0 | 3.96 |
-| 9 | jam system | 8 | 1,8 k | -2 % | 33 % | PARTY ROYAL JAZAN 2.2 / جازان | 22 % | 53 min | 0 | 3.91 |
-| 10 | practice | 1565 | 10,9 M | -3 % | 9 % | Piece Control 2v2 🎯 | 19 % | 21 min | 12 | 3.80 |
-| 11 | building | 741 | 2,5 M | +5 % | 26 % | 1v1 Build Fight [Rezon] | 22 % | 21 min | 4 | 3.79 |
-| 12 | competitive | 575 | 3,0 M | -2 % | 22 % | 1v1 Build Fight [Rezon] | 19 % | 20 min | 7 | 3.68 |
-| 13 | series | 4 | 3,9 k | +2 % | 49 % | Okimaz 1v1 [BUILD FIGHT] | 17 % | 17 min | 0 | 3.57 |
-| 14 | card game | 7 | 2,3 k | -5 % | 48 % | Anime Girl Card Collection | 24 % | 45 min | 0 | 3.41 |
-| 15 | 4v4 | 47 | 232,2 k | -8 % | 41 % | PRO ZONE WARS (1V1 TO 4V4) | 17 % | 22 min | 0 | 3.38 |
-| 16 | 2v2 | 177 | 2,5 M | -4 % | 40 % | Piece Control 2v2 🎯 | 17 % | 22 min | 0 | 3.32 |
-| 17 | winterfest | 39 | 77,1 k | +311 % | 27 % | CHRISTMAS ESCAPE ROOM 50+ 🎄 | 7 % | 20 min | 0 | 3.28 |
-| 18 | zonewars | 448 | 3,6 M | -3 % | 17 % | BOX PVP | 15 % | 24 min | 3 | 3.16 |
-| 19 | respawn | 120 | 920,5 k | +18 % | 41 % | The Pit - Free For All | 13 % | 23 min | 1 | 3.07 |
-| 20 | arena | 118 | 320,6 k | +6 % | 22 % | 🥇🏆🇵🇸سكرمز فلسطين 🇵🇸🏆🥇 | 13 % | 21 min | 1 | 3.06 |
-| 21 | role playing | 421 | 1,2 M | +3 % | 12 % | Be A Teacher | 14 % | 25 min | 5 | 3.06 |
-| 22 | roguelike | 166 | 406,0 k | -3 % | 15 % | GRINCH ESCAPE [ROGUELIKE] | 14 % | 34 min | 0 | 3.03 |
-| 23 | peaceful | 34 | 41,0 k | +219 % | 62 % | Sort The Mall | 10 % | 21 min | 0 | 3.02 |
-| 24 | rounds | 21 | 16,7 k | +1 % | 31 % | CHILL GUY PILLARS! 🐻❄️ | 13 % | 18 min | 0 | 2.91 |
-| 25 | 2d | 6 | 2,7 k | +65 % | 58 % | PULSESHIFT: RHYTHM DASH | 10 % | 11 min | 0 | 2.80 |
+| 1 | aim course | 188 | 792,1 k | +15 % | 21 % | Ranked Aim Edit Piece 1v1 Practice 🎯 | 24 % | 21 min | 2 | 5.03 |
+| 2 | edit course | 223 | 868,8 k | +13 % | 19 % | Ranked Aim Edit Piece 1v1 Practice 🎯 | 25 % | 21 min | 1 | 4.92 |
+| 3 | 7v7 | 3 | 688 | +98 % | 60 % | SCHOVEČKY [DAVEC] | 18 % | 15 min | 0 | 4.25 |
+| 4 | jam system | 12 | 2,2 k | +6 % | 25 % | PARTY ROYAL JAZAN 2.2 / جازان | 23 % | 58 min | 0 | 4.20 |
+| 5 | rpg | 51 | 324,4 k | +311 % | 77 % | Ragdoll Super Powers | 18 % | 30 min | 2 | 4.12 |
+| 6 | party world | 91 | 95,3 k | +1 % | 32 % | LYADOLL PARTY | 32 % | 43 min | 0 | 3.89 |
+| 7 | training | 253 | 839,8 k | +3 % | 26 % | the Last STORM 🌀 - 2v2 سكرمز العاصفه | 22 % | 20 min | 1 | 3.79 |
+| 8 | card game | 6 | 2,5 k | -1 % | 48 % | Anime Girl Card Collection | 40 % | 47 min | 0 | 3.72 |
+| 9 | building | 759 | 2,5 M | +1 % | 26 % | 1v1 Build Fight [Rezon] | 23 % | 21 min | 8 | 3.50 |
+| 10 | competitive | 613 | 3,2 M | -1 % | 21 % | 1v1 Build Fight [Rezon] | 21 % | 20 min | 12 | 3.44 |
+| 11 | 1v1 | 1305 | 5,6 M | -1 % | 13 % | 1V1 WITH EVERY GUN | 21 % | 21 min | 9 | 3.41 |
+| 12 | practice | 1623 | 11,1 M | -2 % | 9 % | Piece Control 2v2 🎯 | 20 % | 21 min | 17 | 3.34 |
+| 13 | tutorial | 10 | 5,7 k | +4 % | 60 % | How to Build Map 📝 | 23 % | 19 min | 1 | 3.32 |
+| 14 | zonewars | 452 | 3,7 M | -4 % | 17 % | BOX PVP | 19 % | 24 min | 3 | 3.31 |
+| 15 | respawn | 121 | 955,9 k | +15 % | 40 % | The Pit - Free For All | 17 % | 23 min | 1 | 3.30 |
+| 16 | 2v2 | 188 | 2,6 M | -4 % | 40 % | Piece Control 2v2 🎯 | 19 % | 21 min | 0 | 3.06 |
+| 17 | roguelike | 176 | 498,7 k | +10 % | 17 % | GRINCH ESCAPE [ROGUELIKE] | 15 % | 33 min | 1 | 3.03 |
+| 18 | single player | 42 | 14,2 k | +1 % | 23 % | OG MOVEMENT TILTED المشية القديمة | 16 % | 18 min | 0 | 2.64 |
+| 19 | gun fight | 64 | 214,0 k | +77 % | 80 % | Prisoners vs Cops | 14 % | 21 min | 1 | 2.60 |
+| 20 | sandbox | 85 | 623,7 k | +34 % | 40 % | Ragdoll Super Powers | 11 % | 20 min | 12 | 2.58 |
+| 21 | 4v4 | 52 | 248,3 k | -4 % | 41 % | PRO ZONE WARS (1V1 TO 4V4) | 15 % | 19 min | 0 | 2.57 |
+| 22 | rounds | 24 | 18,5 k | +2 % | 28 % | CHILL GUY PILLARS! 🐻❄️ | 14 % | 19 min | 0 | 2.56 |
+| 23 | fighting | 175 | 350,1 k | -31 % | 7 % | Ability Craft | 19 % | 21 min | 0 | 2.54 |
+| 24 | free for all | 1360 | 4,4 M | -6 % | 9 % | The Pit - Free For All | 16 % | 22 min | 15 | 2.50 |
+| 25 | hub | 11 | 9,4 k | +155 % | 73 % | 1V1 PRONOTE build fight | 10 % | 8 min | 0 | 2.47 |
 
 ## Mots-clés suivis (config/watchlist.txt)
 
 | Mot-clé | Îles actives | Maps ≥ 200 connectés | Joueurs | Hausse | 14 derniers jours |
 |---|---|---|---|---|---|
-| pillars | 207 | 24 | 2,1 M | -12 % |       ▁▁▅▆█▆▃▅ |
-| brainrot | 131 | 9 | 1,3 M | +24 % |       ▁▁▄▄▄▆▆█ |
-| tycoon | 1029 | 42 | 3,0 M | +5 % |       ▁▂▃▅▆▇▆█ |
-| steal | 121 | 5 | 971,2 k | +14 % |       ▁▁▅▅▆▇▆█ |
-| 2v2 | 195 | 27 | 2,7 M | -4 % |       ▁▁▂▅█▇▆▇ |
-| realistic | 91 | 10 | 775,0 k | +1 % |       ▁▁▂▆▇█▆▇ |
-| box | 218 | 19 | 1,7 M | -16 % |       ▁▃▅▆█▇▆▇ |
-| zone wars | 151 | 15 | 1,2 M | -11 % |       ▁▁▆▇█▇▆▇ |
-| 1v1 | 1391 | 70 | 6,1 M | +1 % |       ▁▂▃▄█▇▇▇ |
-| horror | 782 | 14 | 997,7 k | -24 % |       ▁▂▃▅█▆▅▆ |
-| escape | 809 | 24 | 1,4 M | -19 % |       ▁▂▃▅█▇▅▆ |
-| roguelike | 173 | 12 | 413,9 k | -3 % |       ▁▁▄▅▇▇▆█ |
-| deathrun | 675 | 24 | 1,2 M | -16 % |       ▁▂▄▅█▇▆▆ |
-| prop hunt | 119 | 2 | 121,5 k | -4 % |       ▁▂▃▄▆█▅▆ |
-| red vs blue | 143 | 11 | 1,4 M | -1 % |       ▁▁▃▅█▆▅▇ |
-| evolution | 82 | 0 | 31,0 k | -29 % |       ▁▂▃▄█▇▄▅ |
-| 67 | 57 | 0 | 29,0 k | +14 % |       ▁▂▄▄▅▆█▆ |
-| new year | 1 | 0 | 160 | -48 % |       ▁▁▃▂█▂▁▂ |
-| christmas | 116 | 3 | 194,0 k | -41 % |       ▁▁▂▂█▆▃▄ |
-| winter | 47 | 1 | 59,5 k | -13 % |       ▁▂▄▄█▆▅▄ |
-| sniper | 102 | 4 | 358,1 k | -21 % |       ▁▃▆▇█▅▄▇ |
-| squad | 32 | 4 | 136,2 k | +59 % |       ▁▂▂▂▄█▅▅ |
-| events | 8 | 0 | 7,8 k | -24 % |       ▁▅▆▇█▆▄▅ |
-| for animals | 47 | 5 | 207,5 k | +5 % |       ▁▄▄▇▅▄▇█ |
-| dumpling | 14 | 1 | 25,0 k | +4 % |       ▁▁▁▆▇█▆▅ |
-| clean | 64 | 2 | 65,1 k | +11 % |       ▁▁▁▁▅█▆▄ |
-| gun game | 170 | 4 | 414,5 k | -11 % |       ▁▃▅▆▇▆▄█ |
+| pillars | 220 | 28 | 2,3 M | -15 % |      ▁▁▅▆█▆▃▅▆ |
+| brainrot | 139 | 11 | 1,3 M | +30 % |      ▁▁▄▄▄▆▆▇█ |
+| tycoon | 1069 | 47 | 2,9 M | +5 % |      ▁▂▃▅▆▇▆█▇ |
+| steal | 114 | 6 | 965,1 k | +16 % |      ▁▁▅▅▆▇▆█▇ |
+| 2v2 | 208 | 28 | 2,7 M | -4 % |      ▁▁▂▅█▇▆▇▇ |
+| realistic | 103 | 10 | 852,5 k | -12 % |      ▁▁▂▆▇█▆▇▇ |
+| box | 228 | 21 | 1,8 M | -11 % |      ▁▃▅▆█▇▆▇▇ |
+| zone wars | 158 | 15 | 1,3 M | -7 % |      ▁▁▆▇█▇▆▇▇ |
+| 1v1 | 1439 | 72 | 6,1 M | -3 % |      ▁▂▃▄█▇▇▇▇ |
+| horror | 832 | 20 | 1,1 M | -19 % |      ▁▂▃▅█▆▅▆▆ |
+| escape | 859 | 29 | 1,6 M | -17 % |      ▁▂▃▅█▇▅▆▆ |
+| roguelike | 184 | 13 | 508,3 k | +9 % |      ▁▁▃▄▆▅▅▆█ |
+| deathrun | 694 | 24 | 1,3 M | -13 % |      ▁▂▄▅█▇▆▆▇ |
+| prop hunt | 121 | 3 | 152,2 k | -32 % |      ▁▂▃▄▆█▅▆▇ |
+| red vs blue | 151 | 10 | 1,4 M | -1 % |      ▁▁▃▅█▆▅▇▆ |
+| evolution | 83 | 0 | 29,9 k | -35 % |      ▁▂▃▄█▇▄▅▅ |
+| 67 | 61 | 0 | 34,1 k | +2 % |      ▁▂▄▄▅▆█▆▇ |
+| new year | 1 | 0 | 208 | -58 % |      ▁▁▃▂█▂▁▂▃ |
+| christmas | 112 | 3 | 173,4 k | -48 % |      ▁▁▂▂█▆▃▄▃ |
+| winter | 53 | 1 | 57,4 k | -24 % |      ▁▂▄▄█▆▅▄▃ |
+| sniper | 114 | 3 | 330,4 k | -10 % |      ▁▃▆▇█▅▄▇▇ |
+| squad | 36 | 4 | 133,0 k | -32 % |      ▁▂▂▂▄█▅▅▅ |
+| events | 7 | 0 | 8,0 k | -25 % |      ▁▅▆▇█▆▄▅▅ |
+| for animals | 51 | 6 | 202,0 k | +39 % |      ▁▄▄▇▅▄▇█▇ |
+| dumpling | 15 | 1 | 27,0 k | -19 % |      ▁▁▁▆▇█▆▅▆ |
+| clean | 71 | 2 | 56,3 k | -42 % |      ▁▁▁▁▅█▆▄▃ |
+| gun game | 173 | 4 | 394,8 k | -7 % |      ▁▃▅▆▇▆▄█▇ |
 
 _Au début, les courbes montent aussi parce que la couverture s'élargit chaque jour._
