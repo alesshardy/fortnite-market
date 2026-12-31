@@ -1,6 +1,6 @@
-# Nouvelles maps — rapport du 2026-12-29
+# Nouvelles maps — rapport du 2026-12-30
 
-**7863** maps de créateurs repérées depuis la construction du catalogue (la plus ancienne : 2026-12-21).
+**8749** maps de créateurs repérées depuis la construction du catalogue (la plus ancienne : 2026-12-21).
 
 - **Début de public** : au moins 100 joueurs sur une journée.
 - **Viable** : au moins 200 connectés en moyenne sur une journée.
@@ -12,226 +12,226 @@
 
 | Thème | Sorties | Début de public | Viables | Temps | Retour J1 | Tiennent |
 |---|---|---|---|---|---|---|
-| toutes les maps | 7863 | 3208 (41 %) | 52 (0.7 %) | 15 min | 7 % | trop tôt |
+| toutes les maps | 8749 | 3617 (41 %) | 63 (0.7 %) | 15 min | 7 % | trop tôt |
 
 ## Par mot-clé suivi (config/watchlist.txt)
 
 | Thème | Sorties | Début de public | Viables | Temps | Retour J1 | Tiennent |
 |---|---|---|---|---|---|---|
-| dumpling | 21 | 14 (67 %) | 1 (4.8 %) | 23 min | 8 % | trop tôt |
-| for animals | 80 | 55 (69 %) | 3 (3.8 %) | 25 min | 7 % | trop tôt |
-| realistic | 68 | 32 (47 %) | 2 (2.9 %) | 12 min | 7 % | trop tôt |
-| squad | 42 | 10 (24 %) | 1 (2.4 %) | 17 min | 13 % | trop tôt |
-| horror | 357 | 174 (49 %) | 6 (1.7 %) | 12 min | 4 % | trop tôt |
-| escape | 463 | 223 (48 %) | 6 (1.3 %) | 14 min | 4 % | trop tôt |
-| steal | 168 | 89 (53 %) | 2 (1.2 %) | 22 min | 6 % | trop tôt |
-| roguelike | 93 | 34 (37 %) | 1 (1.1 %) | 16 min | 4 % | trop tôt |
-| deathrun | 372 | 214 (58 %) | 4 (1.1 %) | 14 min | 5 % | trop tôt |
-| box | 199 | 61 (31 %) | 2 (1.0 %) | 12 min | 8 % | trop tôt |
-| zone wars | 126 | 36 (29 %) | 1 (0.8 %) | 11 min | 7 % | trop tôt |
-| red vs blue | 146 | 51 (35 %) | 1 (0.7 %) | 16 min | 6 % | trop tôt |
-| tycoon | 1234 | 664 (54 %) | 8 (0.6 %) | 21 min | 7 % | trop tôt |
-| 1v1 | 1395 | 520 (37 %) | 3 (0.2 %) | 14 min | 12 % | trop tôt |
-| pillars | 215 | 78 (36 %) | 0 (0.0 %) | 13 min | 6 % | trop tôt |
-| brainrot | 130 | 59 (45 %) | 0 (0.0 %) | 20 min | 9 % | trop tôt |
-| 2v2 | 164 | 54 (33 %) | 0 (0.0 %) | 11 min | 6 % | trop tôt |
-| prop hunt | 65 | 27 (42 %) | 0 (0.0 %) | 11 min | 1 % | trop tôt |
-| evolution | 30 | 23 (77 %) | 0 (0.0 %) | 22 min | 8 % | trop tôt |
-| 67 | 46 | 10 (22 %) | 0 (0.0 %) | 17 min | 7 % | trop tôt |
-| new year | 15 | 6 (40 %) | 0 (0.0 %) | 8 min | 2 % | trop tôt |
-| christmas | 217 | 105 (48 %) | 0 (0.0 %) | 14 min | 5 % | trop tôt |
-| winter | 63 | 32 (51 %) | 0 (0.0 %) | 16 min | 5 % | trop tôt |
-| sniper | 141 | 70 (50 %) | 0 (0.0 %) | 14 min | 8 % | trop tôt |
-| clean | 118 | 47 (40 %) | 0 (0.0 %) | 20 min | 5 % | trop tôt |
-| gun game | 424 | 102 (24 %) | 0 (0.0 %) | 15 min | 9 % | trop tôt |
+| dumpling | 24 | 16 (67 %) | 1 (4.2 %) | 23 min | 9 % | trop tôt |
+| realistic | 74 | 33 (45 %) | 3 (4.1 %) | 12 min | 8 % | trop tôt |
+| for animals | 83 | 59 (71 %) | 3 (3.6 %) | 25 min | 7 % | trop tôt |
+| squad | 47 | 11 (23 %) | 1 (2.1 %) | 19 min | 8 % | trop tôt |
+| horror | 391 | 197 (50 %) | 6 (1.5 %) | 12 min | 4 % | trop tôt |
+| deathrun | 416 | 237 (57 %) | 6 (1.4 %) | 14 min | 5 % | trop tôt |
+| box | 232 | 72 (31 %) | 3 (1.3 %) | 13 min | 10 % | trop tôt |
+| escape | 518 | 257 (50 %) | 6 (1.2 %) | 14 min | 4 % | trop tôt |
+| steal | 194 | 96 (49 %) | 2 (1.0 %) | 22 min | 7 % | trop tôt |
+| roguelike | 105 | 43 (41 %) | 1 (1.0 %) | 17 min | 4 % | trop tôt |
+| tycoon | 1397 | 745 (53 %) | 10 (0.7 %) | 21 min | 7 % | trop tôt |
+| zone wars | 137 | 39 (28 %) | 1 (0.7 %) | 12 min | 9 % | trop tôt |
+| red vs blue | 159 | 56 (35 %) | 1 (0.6 %) | 16 min | 6 % | trop tôt |
+| 1v1 | 1533 | 571 (37 %) | 4 (0.3 %) | 15 min | 12 % | trop tôt |
+| pillars | 239 | 90 (38 %) | 0 (0.0 %) | 13 min | 7 % | trop tôt |
+| brainrot | 146 | 65 (45 %) | 0 (0.0 %) | 19 min | 9 % | trop tôt |
+| 2v2 | 175 | 58 (33 %) | 0 (0.0 %) | 11 min | 6 % | trop tôt |
+| prop hunt | 71 | 31 (44 %) | 0 (0.0 %) | 11 min | 2 % | trop tôt |
+| evolution | 35 | 25 (71 %) | 0 (0.0 %) | 22 min | 7 % | trop tôt |
+| 67 | 47 | 11 (23 %) | 0 (0.0 %) | 19 min | 7 % | trop tôt |
+| new year | 17 | 7 (41 %) | 0 (0.0 %) | 8 min | 9 % | trop tôt |
+| christmas | 221 | 105 (48 %) | 0 (0.0 %) | 14 min | 6 % | trop tôt |
+| winter | 68 | 35 (51 %) | 0 (0.0 %) | 16 min | 5 % | trop tôt |
+| sniper | 151 | 76 (50 %) | 0 (0.0 %) | 14 min | 8 % | trop tôt |
+| clean | 123 | 51 (41 %) | 0 (0.0 %) | 20 min | 6 % | trop tôt |
+| gun game | 466 | 107 (23 %) | 0 (0.0 %) | 15 min | 9 % | trop tôt |
 
 ## Par tag
 
 | Thème | Sorties | Début de public | Viables | Temps | Retour J1 | Tiennent |
 |---|---|---|---|---|---|---|
-| sandbox | 101 | 69 (68 %) | 10 (9.9 %) | 14 min | 7 % | trop tôt |
-| physics | 94 | 63 (67 %) | 8 (8.5 %) | 12 min | 7 % | trop tôt |
-| squad | 32 | 9 (28 %) | 1 (3.1 %) | 17 min | 14 % | trop tôt |
-| rpg | 67 | 24 (36 %) | 2 (3.0 %) | 19 min | 12 % | trop tôt |
-| edit course | 41 | 12 (29 %) | 1 (2.4 %) | 16 min | 20 % | trop tôt |
-| duo | 93 | 28 (30 %) | 2 (2.2 %) | 15 min | 9 % | trop tôt |
-| survival horror | 318 | 158 (50 %) | 6 (1.9 %) | 12 min | 4 % | trop tôt |
-| aim course | 55 | 13 (24 %) | 1 (1.8 %) | 11 min | 14 % | trop tôt |
-| open world | 173 | 103 (60 %) | 3 (1.7 %) | 19 min | 9 % | trop tôt |
-| battle royale | 254 | 77 (30 %) | 4 (1.6 %) | 14 min | 7 % | trop tôt |
-| clicker | 66 | 27 (41 %) | 1 (1.5 %) | 17 min | 4 % | trop tôt |
-| escape | 412 | 193 (47 %) | 6 (1.5 %) | 13 min | 4 % | trop tôt |
-| horror | 337 | 159 (47 %) | 5 (1.5 %) | 12 min | 4 % | trop tôt |
-| memes | 65 | 26 (40 %) | 1 (1.5 %) | 12 min | 7 % | trop tôt |
-| respawn | 136 | 37 (27 %) | 2 (1.5 %) | 15 min | 10 % | trop tôt |
-| simulator | 1371 | 808 (59 %) | 20 (1.5 %) | 21 min | 7 % | trop tôt |
-| just for fun | 2040 | 1115 (55 %) | 29 (1.4 %) | 17 min | 7 % | trop tôt |
-| 3v3 | 78 | 29 (37 %) | 1 (1.3 %) | 12 min | 5 % | trop tôt |
-| driver simulator | 157 | 90 (57 %) | 2 (1.3 %) | 19 min | 8 % | trop tôt |
-| first person | 311 | 136 (44 %) | 4 (1.3 %) | 13 min | 4 % | trop tôt |
-| race | 311 | 171 (55 %) | 4 (1.3 %) | 14 min | 7 % | trop tôt |
-| survival | 298 | 146 (49 %) | 4 (1.3 %) | 15 min | 8 % | trop tôt |
-| adventure | 567 | 203 (36 %) | 7 (1.2 %) | 18 min | 6 % | trop tôt |
-| attack | 85 | 27 (32 %) | 1 (1.2 %) | 13 min | 12 % | trop tôt |
-| deathrun | 368 | 212 (58 %) | 4 (1.1 %) | 14 min | 5 % | trop tôt |
-| roguelike | 88 | 31 (35 %) | 1 (1.1 %) | 16 min | 3 % | trop tôt |
-| role playing | 184 | 87 (47 %) | 2 (1.1 %) | 18 min | 8 % | trop tôt |
-| solo | 177 | 60 (34 %) | 2 (1.1 %) | 12 min | 6 % | trop tôt |
-| team deathmatch | 199 | 68 (34 %) | 2 (1.0 %) | 16 min | 6 % | trop tôt |
-| competitive | 681 | 250 (37 %) | 6 (0.9 %) | 15 min | 13 % | trop tôt |
-| practice | 761 | 302 (40 %) | 7 (0.9 %) | 16 min | 12 % | trop tôt |
-| pve | 227 | 91 (40 %) | 2 (0.9 %) | 17 min | 5 % | trop tôt |
-| zonewars | 347 | 129 (37 %) | 3 (0.9 %) | 14 min | 7 % | trop tôt |
-| casual | 1363 | 743 (55 %) | 11 (0.8 %) | 18 min | 7 % | trop tôt |
-| exploration | 124 | 42 (34 %) | 1 (0.8 %) | 14 min | 3 % | trop tôt |
-| funny | 246 | 100 (41 %) | 2 (0.8 %) | 12 min | 6 % | trop tôt |
-| party game | 554 | 260 (47 %) | 4 (0.7 %) | 13 min | 5 % | trop tôt |
-| tycoon | 1195 | 656 (55 %) | 8 (0.7 %) | 21 min | 7 % | trop tôt |
-| minigame | 522 | 262 (50 %) | 3 (0.6 %) | 13 min | 5 % | trop tôt |
-| parkour | 481 | 266 (55 %) | 3 (0.6 %) | 13 min | 5 % | trop tôt |
-| shooter | 345 | 113 (33 %) | 2 (0.6 %) | 14 min | 6 % | trop tôt |
-| sports | 191 | 92 (48 %) | 1 (0.5 %) | 14 min | 7 % | trop tôt |
-| battle | 225 | 76 (34 %) | 1 (0.4 %) | 12 min | 7 % | trop tôt |
-| co-op | 518 | 271 (52 %) | 2 (0.4 %) | 15 min | 5 % | trop tôt |
-| action | 358 | 114 (32 %) | 1 (0.3 %) | 12 min | 6 % | trop tôt |
-| building | 711 | 254 (36 %) | 2 (0.3 %) | 14 min | 12 % | trop tôt |
-| free for all | 1149 | 453 (39 %) | 3 (0.3 %) | 14 min | 8 % | trop tôt |
-| pvp | 1275 | 477 (37 %) | 4 (0.3 %) | 13 min | 8 % | trop tôt |
-| boxfight | 440 | 75 (17 %) | 1 (0.2 %) | 13 min | 10 % | trop tôt |
-| collection | 405 | 165 (41 %) | 1 (0.2 %) | 18 min | 6 % | trop tôt |
-| 1v1 | 1325 | 489 (37 %) | 1 (0.1 %) | 13 min | 12 % | trop tôt |
-| 2d | 26 | 6 (23 %) | 0 (0.0 %) | 13 min | 10 % | trop tôt |
-| 2v2 | 155 | 51 (33 %) | 0 (0.0 %) | 11 min | 6 % | trop tôt |
-| 4v4 | 96 | 22 (23 %) | 0 (0.0 %) | 11 min | 4 % | trop tôt |
-| 5v5 | 49 | 15 (31 %) | 0 (0.0 %) | 18 min | 6 % | trop tôt |
-| 6v6 | 35 | 6 (17 %) | 0 (0.0 %) | 13 min | 12 % | trop tôt |
-| 7v7 | 21 | 3 (14 %) | 0 (0.0 %) | 10 min | 9 % | trop tôt |
-| 8v8 | 60 | 11 (18 %) | 0 (0.0 %) | 13 min | 9 % | trop tôt |
-| ad | 19 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
-| arcade | 173 | 61 (35 %) | 0 (0.0 %) | 9 min | 4 % | trop tôt |
-| arena | 320 | 106 (33 %) | 0 (0.0 %) | 11 min | 7 % | trop tôt |
-| artistic | 37 | 4 (11 %) | 0 (0.0 %) | 11 min | 13 % | trop tôt |
-| atmospheric | 84 | 21 (25 %) | 0 (0.0 %) | 11 min | 5 % | trop tôt |
-| base | 48 | 12 (25 %) | 0 (0.0 %) | 14 min | 10 % | trop tôt |
-| base building | 66 | 28 (42 %) | 0 (0.0 %) | 17 min | 9 % | trop tôt |
-| board game | 64 | 20 (31 %) | 0 (0.0 %) | 12 min | 8 % | trop tôt |
-| boss battle | 205 | 87 (42 %) | 0 (0.0 %) | 15 min | 5 % | trop tôt |
-| capture the flag | 29 | 7 (24 %) | 0 (0.0 %) | 8 min | 10 % | trop tôt |
-| card game | 28 | 5 (18 %) | 0 (0.0 %) | 19 min | 10 % | trop tôt |
-| choices matter | 30 | 6 (20 %) | 0 (0.0 %) | 13 min | 6 % | trop tôt |
-| classes | 21 | 8 (38 %) | 0 (0.0 %) | 13 min | 9 % | trop tôt |
-| crafting | 29 | 3 (10 %) | 0 (0.0 %) | 4 min | 0 % | trop tôt |
-| creatures | 123 | 57 (46 %) | 0 (0.0 %) | 17 min | 5 % | trop tôt |
-| defend | 40 | 10 (25 %) | 0 (0.0 %) | 11 min | 4 % | trop tôt |
-| difficulty: easy | 109 | 49 (45 %) | 0 (0.0 %) | 14 min | 5 % | trop tôt |
-| difficulty: hard | 89 | 45 (51 %) | 0 (0.0 %) | 16 min | 7 % | trop tôt |
-| difficulty: impossible | 53 | 25 (47 %) | 0 (0.0 %) | 21 min | 8 % | trop tôt |
-| difficulty: medium | 61 | 17 (28 %) | 0 (0.0 %) | 12 min | 4 % | trop tôt |
-| difficulty: ultra hard | 14 | 3 (21 %) | 0 (0.0 %) | 13 min | 6 % | trop tôt |
-| difficulty: very hard | 22 | 5 (23 %) | 0 (0.0 %) | 16 min | 9 % | trop tôt |
-| economy | 104 | 34 (33 %) | 0 (0.0 %) | 16 min | 7 % | trop tôt |
-| educational | 36 | 2 (6 %) | 0 (0.0 %) | 9 min | 7 % | trop tôt |
+| sandbox | 139 | 94 (68 %) | 12 (8.6 %) | 14 min | 7 % | trop tôt |
+| physics | 120 | 81 (68 %) | 10 (8.3 %) | 12 min | 8 % | trop tôt |
+| open world | 192 | 114 (59 %) | 6 (3.1 %) | 20 min | 10 % | trop tôt |
+| duo | 107 | 34 (32 %) | 3 (2.8 %) | 15 min | 8 % | trop tôt |
+| rpg | 71 | 27 (38 %) | 2 (2.8 %) | 17 min | 13 % | trop tôt |
+| squad | 36 | 10 (28 %) | 1 (2.8 %) | 21 min | 11 % | trop tôt |
+| clicker | 79 | 36 (46 %) | 2 (2.5 %) | 18 min | 6 % | trop tôt |
+| edit course | 44 | 12 (27 %) | 1 (2.3 %) | 16 min | 20 % | trop tôt |
+| 3v3 | 89 | 38 (43 %) | 2 (2.2 %) | 13 min | 6 % | trop tôt |
+| memes | 91 | 47 (52 %) | 2 (2.2 %) | 11 min | 5 % | trop tôt |
+| base | 57 | 16 (28 %) | 1 (1.8 %) | 12 min | 11 % | trop tôt |
+| difficulty: impossible | 56 | 27 (48 %) | 1 (1.8 %) | 18 min | 8 % | trop tôt |
+| race | 342 | 185 (54 %) | 6 (1.8 %) | 14 min | 7 % | trop tôt |
+| survival horror | 340 | 174 (51 %) | 6 (1.8 %) | 13 min | 4 % | trop tôt |
+| aim course | 60 | 13 (22 %) | 1 (1.7 %) | 12 min | 12 % | trop tôt |
+| driver simulator | 173 | 101 (58 %) | 3 (1.7 %) | 19 min | 9 % | trop tôt |
+| deathrun | 412 | 235 (57 %) | 6 (1.5 %) | 14 min | 5 % | trop tôt |
+| simulator | 1565 | 914 (58 %) | 23 (1.5 %) | 21 min | 8 % | trop tôt |
+| survival | 340 | 162 (48 %) | 5 (1.5 %) | 15 min | 8 % | trop tôt |
+| battle royale | 281 | 84 (30 %) | 4 (1.4 %) | 13 min | 7 % | trop tôt |
+| respawn | 147 | 41 (28 %) | 2 (1.4 %) | 16 min | 10 % | trop tôt |
+| role playing | 213 | 105 (49 %) | 3 (1.4 %) | 17 min | 8 % | trop tôt |
+| sports | 218 | 108 (50 %) | 3 (1.4 %) | 14 min | 7 % | trop tôt |
+| escape | 466 | 226 (48 %) | 6 (1.3 %) | 14 min | 4 % | trop tôt |
+| horror | 371 | 182 (49 %) | 5 (1.3 %) | 12 min | 3 % | trop tôt |
+| just for fun | 2327 | 1279 (55 %) | 31 (1.3 %) | 17 min | 7 % | trop tôt |
+| first person | 331 | 150 (45 %) | 4 (1.2 %) | 13 min | 4 % | trop tôt |
+| pve | 255 | 101 (40 %) | 3 (1.2 %) | 17 min | 5 % | trop tôt |
+| adventure | 643 | 229 (36 %) | 7 (1.1 %) | 18 min | 6 % | trop tôt |
+| attack | 97 | 29 (30 %) | 1 (1.0 %) | 14 min | 14 % | trop tôt |
+| difficulty: hard | 101 | 52 (51 %) | 1 (1.0 %) | 16 min | 6 % | trop tôt |
+| practice | 824 | 335 (41 %) | 8 (1.0 %) | 16 min | 12 % | trop tôt |
+| roguelike | 99 | 40 (40 %) | 1 (1.0 %) | 16 min | 3 % | trop tôt |
+| solo | 194 | 68 (35 %) | 2 (1.0 %) | 12 min | 8 % | trop tôt |
+| team deathmatch | 217 | 75 (35 %) | 2 (0.9 %) | 15 min | 6 % | trop tôt |
+| casual | 1547 | 854 (55 %) | 12 (0.8 %) | 18 min | 7 % | trop tôt |
+| competitive | 760 | 280 (37 %) | 6 (0.8 %) | 15 min | 13 % | trop tôt |
+| zonewars | 371 | 138 (37 %) | 3 (0.8 %) | 14 min | 6 % | trop tôt |
+| exploration | 136 | 48 (35 %) | 1 (0.7 %) | 14 min | 4 % | trop tôt |
+| parkour | 537 | 301 (56 %) | 4 (0.7 %) | 13 min | 5 % | trop tôt |
+| tycoon | 1357 | 736 (54 %) | 10 (0.7 %) | 21 min | 8 % | trop tôt |
+| funny | 309 | 142 (46 %) | 2 (0.6 %) | 12 min | 6 % | trop tôt |
+| party game | 619 | 294 (47 %) | 4 (0.6 %) | 13 min | 6 % | trop tôt |
+| minigame | 588 | 297 (51 %) | 3 (0.5 %) | 13 min | 6 % | trop tôt |
+| shooter | 379 | 118 (31 %) | 2 (0.5 %) | 15 min | 6 % | trop tôt |
+| teams | 183 | 64 (35 %) | 1 (0.5 %) | 11 min | 6 % | trop tôt |
+| battle | 250 | 84 (34 %) | 1 (0.4 %) | 13 min | 8 % | trop tôt |
+| boss battle | 226 | 96 (42 %) | 1 (0.4 %) | 16 min | 6 % | trop tôt |
+| boxfight | 502 | 89 (18 %) | 2 (0.4 %) | 13 min | 10 % | trop tôt |
+| pvp | 1413 | 535 (38 %) | 6 (0.4 %) | 14 min | 8 % | trop tôt |
+| action | 395 | 127 (32 %) | 1 (0.3 %) | 12 min | 7 % | trop tôt |
+| building | 781 | 275 (35 %) | 2 (0.3 %) | 15 min | 13 % | trop tôt |
+| co-op | 581 | 316 (54 %) | 2 (0.3 %) | 16 min | 5 % | trop tôt |
+| free for all | 1262 | 501 (40 %) | 4 (0.3 %) | 14 min | 8 % | trop tôt |
+| collection | 455 | 182 (40 %) | 1 (0.2 %) | 18 min | 7 % | trop tôt |
+| 1v1 | 1457 | 536 (37 %) | 2 (0.1 %) | 14 min | 13 % | trop tôt |
+| 2d | 27 | 6 (22 %) | 0 (0.0 %) | 13 min | 9 % | trop tôt |
+| 2v2 | 165 | 55 (33 %) | 0 (0.0 %) | 11 min | 5 % | trop tôt |
+| 4v4 | 104 | 23 (22 %) | 0 (0.0 %) | 12 min | 5 % | trop tôt |
+| 5v5 | 51 | 16 (31 %) | 0 (0.0 %) | 14 min | 6 % | trop tôt |
+| 6v6 | 38 | 6 (16 %) | 0 (0.0 %) | 12 min | 9 % | trop tôt |
+| 7v7 | 21 | 3 (14 %) | 0 (0.0 %) | 10 min | 7 % | trop tôt |
+| 8v8 | 62 | 11 (18 %) | 0 (0.0 %) | 13 min | 10 % | trop tôt |
+| ad | 20 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
+| arcade | 187 | 66 (35 %) | 0 (0.0 %) | 9 min | 4 % | trop tôt |
+| arena | 354 | 116 (33 %) | 0 (0.0 %) | 11 min | 8 % | trop tôt |
+| artistic | 42 | 5 (12 %) | 0 (0.0 %) | 16 min | 14 % | trop tôt |
+| atmospheric | 92 | 24 (26 %) | 0 (0.0 %) | 11 min | 3 % | trop tôt |
+| base building | 71 | 30 (42 %) | 0 (0.0 %) | 21 min | 9 % | trop tôt |
+| board game | 69 | 22 (32 %) | 0 (0.0 %) | 14 min | 8 % | trop tôt |
+| capture the flag | 30 | 7 (23 %) | 0 (0.0 %) | 8 min | 8 % | trop tôt |
+| card game | 29 | 5 (17 %) | 0 (0.0 %) | 19 min | 8 % | trop tôt |
+| choices matter | 35 | 10 (29 %) | 0 (0.0 %) | 12 min | 4 % | trop tôt |
+| classes | 24 | 8 (33 %) | 0 (0.0 %) | 12 min | 10 % | trop tôt |
+| crafting | 32 | 5 (16 %) | 0 (0.0 %) | 12 min | 0 % | trop tôt |
+| creatures | 136 | 61 (45 %) | 0 (0.0 %) | 17 min | 5 % | trop tôt |
+| defend | 40 | 10 (25 %) | 0 (0.0 %) | 10 min | 3 % | trop tôt |
+| difficulty: easy | 121 | 53 (44 %) | 0 (0.0 %) | 14 min | 5 % | trop tôt |
+| difficulty: medium | 64 | 18 (28 %) | 0 (0.0 %) | 13 min | 5 % | trop tôt |
+| difficulty: ultra hard | 15 | 3 (20 %) | 0 (0.0 %) | 13 min | 4 % | trop tôt |
+| difficulty: very hard | 22 | 5 (23 %) | 0 (0.0 %) | 16 min | 7 % | trop tôt |
+| economy | 114 | 39 (34 %) | 0 (0.0 %) | 17 min | 7 % | trop tôt |
+| educational | 37 | 3 (8 %) | 0 (0.0 %) | 7 min | 6 % | trop tôt |
 | episodic | 12 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
-| event | 32 | 7 (22 %) | 0 (0.0 %) | 16 min | 11 % | trop tôt |
-| explosives | 26 | 7 (27 %) | 0 (0.0 %) | 16 min | 5 % | trop tôt |
-| farming simulator | 37 | 10 (27 %) | 0 (0.0 %) | 13 min | 3 % | trop tôt |
-| fashion | 31 | 11 (35 %) | 0 (0.0 %) | 15 min | 6 % | trop tôt |
-| fighting | 179 | 48 (27 %) | 0 (0.0 %) | 15 min | 14 % | trop tôt |
-| fortnitemares | 17 | 3 (18 %) | 0 (0.0 %) | 11 min | 2 % | trop tôt |
-| friendly | 124 | 42 (34 %) | 0 (0.0 %) | 13 min | 8 % | trop tôt |
-| gun fight | 131 | 36 (27 %) | 0 (0.0 %) | 13 min | 11 % | trop tôt |
-| gun game | 408 | 97 (24 %) | 0 (0.0 %) | 15 min | 9 % | trop tôt |
-| hardcore | 19 | 2 (11 %) | 0 (0.0 %) | 13 min | 7 % | trop tôt |
-| heroes | 31 | 8 (26 %) | 0 (0.0 %) | 19 min | 10 % | trop tôt |
-| hub | 24 | 4 (17 %) | 0 (0.0 %) | 17 min | 25 % | trop tôt |
-| infection | 34 | 10 (29 %) | 0 (0.0 %) | 13 min | 0 % | trop tôt |
-| jam system | 19 | 2 (11 %) | 0 (0.0 %) | 37 min | 21 % | trop tôt |
-| king of the hill | 29 | 3 (10 %) | 0 (0.0 %) | 10 min | 2 % | trop tôt |
-| melee | 50 | 10 (20 %) | 0 (0.0 %) | 13 min | 3 % | trop tôt |
-| mining | 62 | 17 (27 %) | 0 (0.0 %) | 21 min | 3 % | trop tôt |
+| event | 35 | 7 (20 %) | 0 (0.0 %) | 16 min | 16 % | trop tôt |
+| explosives | 28 | 7 (25 %) | 0 (0.0 %) | 16 min | 5 % | trop tôt |
+| farming simulator | 42 | 12 (29 %) | 0 (0.0 %) | 13 min | 4 % | trop tôt |
+| fashion | 35 | 14 (40 %) | 0 (0.0 %) | 16 min | 6 % | trop tôt |
+| fighting | 207 | 56 (27 %) | 0 (0.0 %) | 16 min | 15 % | trop tôt |
+| fortnitemares | 17 | 3 (18 %) | 0 (0.0 %) | 10 min | 8 % | trop tôt |
+| friendly | 143 | 47 (33 %) | 0 (0.0 %) | 12 min | 7 % | trop tôt |
+| gun fight | 148 | 41 (28 %) | 0 (0.0 %) | 13 min | 12 % | trop tôt |
+| gun game | 450 | 102 (23 %) | 0 (0.0 %) | 15 min | 9 % | trop tôt |
+| hardcore | 19 | 2 (11 %) | 0 (0.0 %) | 14 min | 5 % | trop tôt |
+| heroes | 35 | 11 (31 %) | 0 (0.0 %) | 19 min | 10 % | trop tôt |
+| hub | 25 | 5 (20 %) | 0 (0.0 %) | 10 min | 25 % | trop tôt |
+| infection | 35 | 10 (29 %) | 0 (0.0 %) | 15 min | 0 % | trop tôt |
+| jam system | 19 | 2 (11 %) | 0 (0.0 %) | 33 min | 16 % | trop tôt |
+| king of the hill | 30 | 3 (10 %) | 0 (0.0 %) | 10 min | 2 % | trop tôt |
+| melee | 52 | 11 (21 %) | 0 (0.0 %) | 12 min | 8 % | trop tôt |
+| mining | 66 | 20 (30 %) | 0 (0.0 %) | 20 min | 5 % | trop tôt |
 | moba | 12 | 3 (25 %) | 0 (0.0 %) | 2 min | 22 % | trop tôt |
-| moving | 29 | 11 (38 %) | 0 (0.0 %) | 11 min | 8 % | trop tôt |
-| music | 68 | 28 (41 %) | 0 (0.0 %) | 11 min | 6 % | trop tôt |
-| mystery | 50 | 21 (42 %) | 0 (0.0 %) | 12 min | 4 % | trop tôt |
+| moving | 33 | 13 (39 %) | 0 (0.0 %) | 12 min | 6 % | trop tôt |
+| music | 71 | 31 (44 %) | 0 (0.0 %) | 11 min | 5 % | trop tôt |
+| mystery | 57 | 25 (44 %) | 0 (0.0 %) | 12 min | 3 % | trop tôt |
 | nonlinear | 21 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
-| objective | 43 | 11 (26 %) | 0 (0.0 %) | 12 min | 2 % | trop tôt |
-| one in the chamber | 24 | 6 (25 %) | 0 (0.0 %) | 15 min | 11 % | trop tôt |
-| one life | 45 | 12 (27 %) | 0 (0.0 %) | 9 min | 12 % | trop tôt |
-| one shot | 140 | 60 (43 %) | 0 (0.0 %) | 15 min | 8 % | trop tôt |
-| party world | 49 | 15 (31 %) | 0 (0.0 %) | 21 min | 28 % | trop tôt |
+| objective | 46 | 11 (24 %) | 0 (0.0 %) | 14 min | 3 % | trop tôt |
+| one in the chamber | 26 | 7 (27 %) | 0 (0.0 %) | 12 min | 11 % | trop tôt |
+| one life | 49 | 14 (29 %) | 0 (0.0 %) | 9 min | 14 % | trop tôt |
+| one shot | 147 | 63 (43 %) | 0 (0.0 %) | 14 min | 8 % | trop tôt |
+| party world | 50 | 16 (32 %) | 0 (0.0 %) | 17 min | 28 % | trop tôt |
 | patchwork | 14 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
-| peaceful | 56 | 14 (25 %) | 0 (0.0 %) | 19 min | 13 % | trop tôt |
-| pinball | 18 | 3 (17 %) | 0 (0.0 %) | 2 min | 100 % | trop tôt |
-| pixel art | 26 | 1 (4 %) | 0 (0.0 %) | 16 min | – | trop tôt |
-| platformer | 139 | 66 (47 %) | 0 (0.0 %) | 11 min | 4 % | trop tôt |
-| point capture | 24 | 4 (17 %) | 0 (0.0 %) | 18 min | 9 % | trop tôt |
+| peaceful | 62 | 15 (24 %) | 0 (0.0 %) | 18 min | 13 % | trop tôt |
+| pinball | 18 | 3 (17 %) | 0 (0.0 %) | 2 min | 50 % | trop tôt |
+| pixel art | 28 | 1 (4 %) | 0 (0.0 %) | 18 min | 0 % | trop tôt |
+| platformer | 158 | 76 (48 %) | 0 (0.0 %) | 11 min | 4 % | trop tôt |
+| point capture | 26 | 4 (15 %) | 0 (0.0 %) | 20 min | 8 % | trop tôt |
 | prop | 18 | 1 (6 %) | 0 (0.0 %) | 6 min | 7 % | trop tôt |
-| prop hunt | 62 | 26 (42 %) | 0 (0.0 %) | 12 min | 1 % | trop tôt |
-| puzzle | 137 | 56 (41 %) | 0 (0.0 %) | 11 min | 4 % | trop tôt |
-| quiz | 38 | 8 (21 %) | 0 (0.0 %) | 12 min | 4 % | trop tôt |
-| retro | 22 | 2 (9 %) | 0 (0.0 %) | 8 min | – | trop tôt |
-| rounds | 72 | 17 (24 %) | 0 (0.0 %) | 11 min | 3 % | trop tôt |
-| runner | 72 | 22 (31 %) | 0 (0.0 %) | 9 min | 4 % | trop tôt |
-| search & destroy | 22 | 2 (9 %) | 0 (0.0 %) | 41 min | 58 % | trop tôt |
-| seasonal | 27 | 10 (37 %) | 0 (0.0 %) | 16 min | 6 % | trop tôt |
-| secrets | 32 | 8 (25 %) | 0 (0.0 %) | 14 min | 3 % | trop tôt |
+| prop hunt | 68 | 29 (43 %) | 0 (0.0 %) | 11 min | 2 % | trop tôt |
+| puzzle | 149 | 61 (41 %) | 0 (0.0 %) | 12 min | 5 % | trop tôt |
+| quiz | 42 | 11 (26 %) | 0 (0.0 %) | 12 min | 4 % | trop tôt |
+| retro | 23 | 2 (9 %) | 0 (0.0 %) | 8 min | – | trop tôt |
+| rounds | 80 | 20 (25 %) | 0 (0.0 %) | 12 min | 3 % | trop tôt |
+| runner | 77 | 23 (30 %) | 0 (0.0 %) | 9 min | 3 % | trop tôt |
+| search & destroy | 22 | 2 (9 %) | 0 (0.0 %) | 45 min | 28 % | trop tôt |
+| seasonal | 28 | 11 (39 %) | 0 (0.0 %) | 14 min | 13 % | trop tôt |
+| secrets | 32 | 8 (25 %) | 0 (0.0 %) | 15 min | 2 % | trop tôt |
 | sequel | 20 | 1 (5 %) | 0 (0.0 %) | 2 min | – | trop tôt |
 | series | 20 | 2 (10 %) | 0 (0.0 %) | 10 min | 1 % | trop tôt |
-| shop | 25 | 4 (16 %) | 0 (0.0 %) | 18 min | 0 % | trop tôt |
-| show | 18 | 4 (22 %) | 0 (0.0 %) | 19 min | 17 % | trop tôt |
-| side scroller | 22 | 2 (9 %) | 0 (0.0 %) | 9 min | 24 % | trop tôt |
-| single player | 141 | 43 (30 %) | 0 (0.0 %) | 8 min | 3 % | trop tôt |
-| skills | 48 | 20 (42 %) | 0 (0.0 %) | 11 min | 16 % | trop tôt |
-| sniper | 125 | 58 (46 %) | 0 (0.0 %) | 15 min | 9 % | trop tôt |
-| space | 61 | 18 (30 %) | 0 (0.0 %) | 12 min | 2 % | trop tôt |
-| stealth | 73 | 26 (36 %) | 0 (0.0 %) | 13 min | 4 % | trop tôt |
-| story | 73 | 25 (34 %) | 0 (0.0 %) | 13 min | 3 % | trop tôt |
-| strategy | 266 | 130 (49 %) | 0 (0.0 %) | 19 min | 6 % | trop tôt |
-| teams | 165 | 55 (33 %) | 0 (0.0 %) | 11 min | 7 % | trop tôt |
-| timed | 61 | 24 (39 %) | 0 (0.0 %) | 11 min | 3 % | trop tôt |
-| top-down | 40 | 3 (8 %) | 0 (0.0 %) | 12 min | 9 % | trop tôt |
-| tower defense | 41 | 13 (32 %) | 0 (0.0 %) | 24 min | 8 % | trop tôt |
-| training | 141 | 52 (37 %) | 0 (0.0 %) | 13 min | 9 % | trop tôt |
-| trios | 42 | 8 (19 %) | 0 (0.0 %) | 18 min | 10 % | trop tôt |
-| trivia | 21 | 3 (14 %) | 0 (0.0 %) | 16 min | 0 % | trop tôt |
-| turn-based | 42 | 9 (21 %) | 0 (0.0 %) | 21 min | 8 % | trop tôt |
-| tutorial | 13 | 4 (31 %) | 0 (0.0 %) | 17 min | 4 % | trop tôt |
-| unbalanced teams | 23 | 7 (30 %) | 0 (0.0 %) | 14 min | 2 % | trop tôt |
-| visual novel | 14 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
-| winterfest | 123 | 57 (46 %) | 0 (0.0 %) | 13 min | 4 % | trop tôt |
-| word games | 19 | 1 (5 %) | 0 (0.0 %) | 16 min | – | trop tôt |
+| shop | 25 | 4 (16 %) | 0 (0.0 %) | 19 min | 1 % | trop tôt |
+| show | 20 | 6 (30 %) | 0 (0.0 %) | 19 min | 6 % | trop tôt |
+| side scroller | 23 | 2 (9 %) | 0 (0.0 %) | 9 min | 24 % | trop tôt |
+| single player | 151 | 44 (29 %) | 0 (0.0 %) | 9 min | 3 % | trop tôt |
+| skills | 55 | 21 (38 %) | 0 (0.0 %) | 12 min | 11 % | trop tôt |
+| sniper | 134 | 63 (47 %) | 0 (0.0 %) | 14 min | 8 % | trop tôt |
+| space | 69 | 21 (30 %) | 0 (0.0 %) | 12 min | 2 % | trop tôt |
+| stealth | 82 | 31 (38 %) | 0 (0.0 %) | 13 min | 4 % | trop tôt |
+| story | 78 | 30 (38 %) | 0 (0.0 %) | 13 min | 2 % | trop tôt |
+| strategy | 294 | 146 (50 %) | 0 (0.0 %) | 19 min | 7 % | trop tôt |
+| timed | 66 | 25 (38 %) | 0 (0.0 %) | 11 min | 4 % | trop tôt |
+| top-down | 41 | 3 (7 %) | 0 (0.0 %) | 12 min | 13 % | trop tôt |
+| tower defense | 43 | 13 (30 %) | 0 (0.0 %) | 24 min | 9 % | trop tôt |
+| training | 159 | 57 (36 %) | 0 (0.0 %) | 14 min | 10 % | trop tôt |
+| trios | 44 | 9 (20 %) | 0 (0.0 %) | 14 min | 11 % | trop tôt |
+| trivia | 22 | 3 (14 %) | 0 (0.0 %) | 18 min | 4 % | trop tôt |
+| turn-based | 44 | 9 (20 %) | 0 (0.0 %) | 20 min | 9 % | trop tôt |
+| tutorial | 15 | 4 (27 %) | 0 (0.0 %) | 17 min | 8 % | trop tôt |
+| unbalanced teams | 24 | 8 (33 %) | 0 (0.0 %) | 11 min | 2 % | trop tôt |
+| visual novel | 15 | 0 (0 %) | 0 (0.0 %) | – | – | trop tôt |
+| winterfest | 132 | 60 (45 %) | 0 (0.0 %) | 13 min | 3 % | trop tôt |
+| word games | 19 | 1 (5 %) | 0 (0.0 %) | 18 min | 9 % | trop tôt |
 
 ## Les 30 nouvelles maps les plus fortes
 
 | Map | Code | Repérée le | Meilleur jour (connectés) | 3 derniers jours | Temps | Retour J1 |
 |---|---|---|---|---|---|---|
-| Ragebait in a Store | 7354-9190-1838 | 2026-12-23 | 10416 | 4515 | 32 min | 30 % |
-| Bullseye Basketball 🏀 | 9873-7595-3830 | 2026-12-28 | 8339 | 4709 | 26 min | 62 % |
-| Ragdoll Super Powers | 2950-0671-7944 | 2026-12-27 | 4978 | 3474 | 32 min | 28 % |
-| Natural Disaster Survival | 5995-2340-9808 | 2026-12-21 | 3640 | 1819 | 38 min | 22 % |
-| SNIPE FOR SCP | 7412-3796-2164 | 2026-12-28 | 3360 | 1532 | 29 min | 26 % |
-| RAGDOLL ARENA | 0576-3800-4109 | 2026-12-25 | 2823 | 1526 | 33 min | 21 % |
-| FIGHT 999999 NOOBS | 0116-9656-6893 | 2026-12-25 | 2775 | 1970 | 29 min | 14 % |
-| SLASH BALL [MINIGAME] | 7135-7349-6743 | 2026-12-22 | 2665 | 2237 | 37 min | 31 % |
-| Become the Strongest Cat | 0487-8258-3766 | 2026-12-24 | 1692 | 1068 | 33 min | 14 % |
-| CRAZY RAMPS CARS | 9201-3129-1840 | 2026-12-23 | 1508 | 1109 | 16 min | 7 % |
-| MEGA RAMP CAR PARKOUR | 2713-2238-8873 | 2026-12-26 | 1414 | 750 | 21 min | 6 % |
-| DUO RELOAD CUP LATE GAME دو ريلود | 5007-0349-8052 | 2026-12-22 | 1367 | 1085 | 23 min | 22 % |
-| Huss For Eggs | 9884-9758-1381 | 2026-12-21 | 1316 | 969 | 35 min | 18 % |
-| BUILD AN ARMY! | 2764-2386-1294 | 2026-12-24 | 1314 | 533 | 39 min | 18 % |
-| Plane Crash Simulator | 0356-1298-4659 | 2026-12-29 | 1307 | 436 | 14 min | – |
-| FLOWSTATE TRAINING | 0205-8083-1726 | 2026-12-24 | 1273 | 1180 | 27 min | 37 % |
-| 🐭 MOUSE HIDE & SEEK 🐱 | 2777-7413-8846 | 2026-12-22 | 1273 | 489 | 19 min | 10 % |
-| VERITY TYCOON | 3406-4844-7382 | 2026-12-24 | 1258 | 300 | 41 min | 18 % |
-| MIDNIGHT TRAIN [HORROR] | 8782-4576-1529 | 2026-12-24 | 1087 | 355 | 22 min | 7 % |
-| Duo Reload EndGame | 6174-2255-4810 | 2026-12-26 | 1036 | 763 | 24 min | 19 % |
-| SCP SIRENHEAD [HORROR] | 6033-2862-5565 | 2026-12-27 | 946 | 380 | 25 min | 11 % |
-| Knife For Animals | 6099-7840-7301 | 2026-12-22 | 695 | 392 | 40 min | 22 % |
-| Lucy Says! [HORROR] | 1855-8773-5780 | 2026-12-23 | 672 | 415 | 13 min | 6 % |
-| SURVIVE THE DESERT | 9465-3088-7989 | 2026-12-25 | 643 | 466 | 37 min | 20 % |
-| PRISON RAGDOLL | 0498-4765-1903 | 2026-12-27 | 621 | 223 | 20 min | 15 % |
-| Ultra Realistic Ragdoll | 8531-6922-4535 | 2026-12-25 | 595 | 322 | 23 min | 19 % |
-| RELOAD DUO CUP ZONE WARS [Endgame] | 1437-8999-5515 | 2026-12-28 | 565 | 288 | 29 min | 26 % |
-| LUXURY VILLA TYCOON 💎 | 5185-3444-4675 | 2026-12-23 | 565 | 9 | 31 min | 7 % |
-| STREAMER TYCOON | 1719-2619-2637 | 2026-12-27 | 505 | 178 | 33 min | 7 % |
-| Jump For Dumplings | 8249-0905-8063 | 2026-12-22 | 504 | 317 | 37 min | 24 % |
+| Ragebait in a Store | 7354-9190-1838 | 2026-12-23 | 10416 | 7327 | 32 min | 32 % |
+| Bullseye Basketball 🏀 | 9873-7595-3830 | 2026-12-28 | 8339 | 6807 | 28 min | 49 % |
+| SNIPE FOR SCP | 7412-3796-2164 | 2026-12-28 | 5113 | 3236 | 34 min | 23 % |
+| Ragdoll Super Powers | 2950-0671-7944 | 2026-12-27 | 4978 | 2190 | 33 min | 25 % |
+| Natural Disaster Survival | 5995-2340-9808 | 2026-12-21 | 3640 | 1195 | 39 min | 22 % |
+| PRISON RAGDOLL | 0498-4765-1903 | 2026-12-27 | 3099 | 1249 | 20 min | 16 % |
+| RAGDOLL ARENA | 0576-3800-4109 | 2026-12-25 | 2823 | 913 | 34 min | 20 % |
+| FIGHT 999999 NOOBS | 0116-9656-6893 | 2026-12-25 | 2775 | 2353 | 30 min | 15 % |
+| SLASH BALL [MINIGAME] | 7135-7349-6743 | 2026-12-22 | 2665 | 1709 | 38 min | 31 % |
+| STREAMER TYCOON | 1719-2619-2637 | 2026-12-27 | 2313 | 942 | 33 min | 10 % |
+| CAR MEGA RAMP OBBY - 100 LEVEL PARKOUR ⭐ | 3748-9067-7820 | 2026-12-29 | 2213 | 794 | 24 min | 13 % |
+| CRASH A PLANE [REAL PHYSICS] | 2744-9215-2209 | 2026-12-30 | 2148 | 717 | 22 min | – |
+| Plane Crash Simulator | 0356-1298-4659 | 2026-12-29 | 1922 | 1077 | 18 min | 37 % |
+| SCP SIRENHEAD [HORROR] | 6033-2862-5565 | 2026-12-27 | 1912 | 983 | 25 min | 12 % |
+| Become the Strongest Cat | 0487-8258-3766 | 2026-12-24 | 1692 | 1018 | 35 min | 14 % |
+| CRAZY RAMPS CARS | 9201-3129-1840 | 2026-12-23 | 1508 | 1125 | 17 min | 7 % |
+| MEGA RAMP CAR PARKOUR | 2713-2238-8873 | 2026-12-26 | 1414 | 330 | 21 min | 7 % |
+| DUO RELOAD CUP LATE GAME دو ريلود | 5007-0349-8052 | 2026-12-22 | 1367 | 841 | 23 min | 22 % |
+| Huss For Eggs | 9884-9758-1381 | 2026-12-21 | 1316 | 698 | 35 min | 18 % |
+| BUILD AN ARMY! | 2764-2386-1294 | 2026-12-24 | 1314 | 355 | 40 min | 19 % |
+| FLOWSTATE TRAINING | 0205-8083-1726 | 2026-12-24 | 1273 | 1054 | 28 min | 35 % |
+| 🐭 MOUSE HIDE & SEEK 🐱 | 2777-7413-8846 | 2026-12-22 | 1273 | 229 | 19 min | 11 % |
+| Duo Reload EndGame | 6174-2255-4810 | 2026-12-26 | 1259 | 992 | 25 min | 20 % |
+| VERITY TYCOON | 3406-4844-7382 | 2026-12-24 | 1258 | 229 | 43 min | 19 % |
+| MIDNIGHT TRAIN [HORROR] | 8782-4576-1529 | 2026-12-24 | 1087 | 287 | 22 min | 7 % |
+| SUPERPOWER RAGDOLL | 8774-2560-0932 | 2026-12-27 | 984 | 494 | 31 min | 19 % |
+| Adopt A Baby 🐣💕 | 4085-9521-2693 | 2026-12-27 | 898 | 342 | 33 min | 17 % |
+| PlaneNG - Plane Crash Simulator | 1654-0162-3846 | 2026-12-28 | 878 | 300 | 37 min | 32 % |
+| RELOAD DUO CUP ZONE WARS [Endgame] | 1437-8999-5515 | 2026-12-28 | 853 | 572 | 28 min | 29 % |
+| HARD PARKOUR ⭐ 6969 DEATHRUN باركور | 8317-1182-1281 | 2026-12-28 | 703 | 264 | 24 min | 14 % |
