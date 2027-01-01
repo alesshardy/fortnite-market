@@ -1,18 +1,18 @@
 {
   "backfill_cursor": null,
   "backfill_done": true,
-  "sweep_offset": 93582,
+  "sweep_offset": 153582,
   "last_run": {
-    "date": "2026-12-31",
-    "catalog_size": 297214,
-    "new_islands": 1459,
-    "islands_queried": 75117,
-    "metric_rows_saved": 17277,
+    "date": "2027-01-01",
+    "catalog_size": 298520,
+    "new_islands": 1306,
+    "islands_queried": 76400,
+    "metric_rows_saved": 17274,
     "api": {
-      "requests": 91233,
-      "rate_limited": 21311,
+      "requests": 91278,
+      "rate_limited": 21333,
       "errors": 0,
-      "not_found": 1970
+      "not_found": 2270
     },
     "minutes": 300.0
   }
